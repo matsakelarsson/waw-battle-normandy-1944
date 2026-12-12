@@ -1,0 +1,66 @@
+id: normandy-1944
+name: Normandy landings
+war: second-world-war
+step: 30
+start: 1944-06-05T23:00
+end: 1944-06-07T01:00
+utc_offset: "+02:00"
+view:
+  center: [-0.78, 49.36]
+  size_km: [100, 58]
+sides:
+  - { id: us, name: United States, ink: blue }
+  - { id: gb, name: Britain and its allies, ink: red }
+  - { id: ca, name: Canada, ink: orange }
+  - { id: de, name: Germany, ink: slate }
+terrain:
+  relief:
+    base_smoothing_m: 90
+    exaggeration: 5
+    contour_interval_m: 20
+    resolution_m: 50
+    margin: [0.35, 0.4]
+    elevation:
+      grid: research/downloads/topography/rgealti-22m
+      source: "IGN RGE ALTI (bare earth, mostly from lidar), Licence Ouverte Etalab 2.0; Copernicus GLO-30 at sea"
+    exclude:
+@@EXCLUDES@@
+  ground:
+    default: { kind: bocage, text: "The bocage of the Bessin and the Cotentin: small fields and orchards behind banks a metre or two high, topped with hedges and trees, and sunken lanes between them. Every field was a little fort; it cost the Allies weeks in the summer of 1944.", source: "Harrison, Cross-Channel Attack; topography.md" }
+    areas:
+@@AREAS@@
+  features:
+@@FEATURES@@
+    # The five beaches, as the plan named them (each beach's notes).
+    - { kind: beach, name: Utah, at: [-1.1730, 49.4180], source: "research/notes/utah.md" }
+    - { kind: beach, name: Omaha, at: [-0.8700, 49.3720], source: "research/notes/omaha.md" }
+    - { kind: beach, name: Gold, at: [-0.5600, 49.3530], source: "research/notes/gold-juno.md" }
+    - { kind: beach, name: Juno, at: [-0.4100, 49.3470], source: "research/notes/gold-juno.md" }
+    - { kind: beach, name: Sword, at: [-0.2900, 49.3100], source: "research/notes/sword.md" }
+    # The strongpoints, batteries and beach sectors (units/*.mjs posts and sectors).
+@@POSTS@@
+
+units:
+@@UNITS@@
+
+people:
+@@PEOPLE@@
+
+moments:
+@@MOMENTS@@
+
+@@WEATHER@@
+
+notes:
+  - "Times are British Double Summer Time, which the Germans also kept in June 1944 (UTC+2): H-hour at Utah and Omaha was 06:30."
+
+sources:
+  - { title: "Omaha Beachhead (US Army, American Forces in Action, 1945)", url: "https://archive.org/details/OmahaBeachhead" }
+  - { title: "Small Unit Actions: Pointe du Hoe (US Army, American Forces in Action, 1946)", url: "https://archive.org/details/SmallUnitActions" }
+  - { title: "Utah Beach to Cherbourg (US Army, American Forces in Action, 1947)", url: "https://archive.org/details/UtahBeachToCherbourg" }
+  - { title: "Gordon A. Harrison, Cross-Channel Attack (US Army in World War II, 1951)", url: "https://archive.org/details/CMHPub741CrossChannelAttack" }
+  - { title: "C. P. Stacey, The Victory Campaign (Official History of the Canadian Army, vol. III, 1960)", url: "https://archive.org/details/victorycampaign0003unse" }
+  - { title: "L. F. Ellis, Victory in the West, vol. I (HMSO, 1962)", url: "https://archive.org/details/victory-west-vol-1" }
+  - { title: "S. E. Morison, The Invasion of France and Germany (History of US Naval Operations in World War II, vol. XI, 1957)", url: "https://archive.org/details/husno-volume-xi-the-invasion-of-france-and-germany-1944-1945" }
+  - { title: "Admiralty, Battle Summary No. 39: Operation Neptune (1947)", url: "https://archive.org/details/battlesummaryno39royalnavy" }
+  - { title: "Normandy landings (Wikipedia)", url: "https://en.wikipedia.org/wiki/Normandy_landings" }
