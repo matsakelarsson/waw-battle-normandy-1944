@@ -1,103 +1,11 @@
 # What `npm run tracks` finds that the battle means. One key per line as the
-# check prints it after "allow:", with the reason after "#".
+# check prints it after "allow:", with the reason after "#". The check holds
+# aircraft to no speed and ships to 700 m a minute, and does not count units
+# aboard a ship as overlapping it.
+allies: us gb ca  # the Allied armies, one side on the field
 
-# Aircraft: one plane for each bomber or troop-carrier stream, flying at 150-250 mph
-# (2,500-6,800 m a minute), far above the check's marching pace.
-fast day-air-albany 00:30 +1  # troop carriers (C-47), mission Albany
-fast day-air-albany 00:40 +1  # troop carriers (C-47), mission Albany
-fast day-air-albany 01:40 +1  # troop carriers (C-47), mission Albany
-fast day-air-boston 01:30 +1  # troop carriers (C-47), mission Boston
-fast day-air-boston 01:38 +1  # troop carriers (C-47), mission Boston
-fast day-air-boston 02:42 +1  # troop carriers (C-47), mission Boston
-fast day-air-chicago 03:45 +1  # glider tugs, mission Chicago
-fast day-air-chicago 03:58 +1  # glider tugs, mission Chicago
-fast day-air-detroit 03:55 +1  # glider tugs, mission Detroit
-fast day-air-detroit 04:08 +1  # glider tugs, mission Detroit
-fast day-air-keokuk 20:40 +1  # glider tugs, mission Keokuk
-fast day-air-keokuk 20:50 +1  # glider tugs, mission Keokuk
-fast day-air-keokuk 20:53 +1  # glider tugs, mission Keokuk
-fast day-air-elmira-1 20:50 +1  # glider tugs, mission Elmira
-fast day-air-elmira-1 21:03 +1  # glider tugs, mission Elmira
-fast day-air-elmira-2 22:40 +1  # glider tugs, mission Elmira
-fast day-air-elmira-2 22:55 +1  # glider tugs, mission Elmira
-fast day-air-tonga-coup 00:02 +1  # Halifax tugs, the Orne bridges coup de main
-fast day-air-tonga-coup 00:12 +1  # Halifax tugs, the Orne bridges coup de main
-fast day-air-tonga-3para 00:35 +1  # troop carriers, Operation Tonga
-fast day-air-tonga-3para 01:00 +1  # troop carriers, Operation Tonga
-fast day-air-tonga-5para 00:35 +1  # troop carriers, Operation Tonga
-fast day-air-tonga-5para 01:00 +1  # troop carriers, Operation Tonga
-fast day-air-tonga-gliders 03:05 +1  # glider tugs, Operation Tonga
-fast day-air-tonga-gliders 03:35 +1  # glider tugs, Operation Tonga
-fast day-air-mallard-n 20:49 +1  # glider tugs, Operation Mallard
-fast day-air-mallard-n 21:04 +1  # glider tugs, Operation Mallard
-fast day-air-mallard-w 20:48 +1  # glider tugs, Operation Mallard
-fast day-air-mallard-w 20:58 +1  # glider tugs, Operation Mallard
-fast day-air-mallard-w 21:02 +1  # glider tugs, Operation Mallard
-fast day-air-bc-crisbecq 23:25  # Bomber Command heavy bombers on a battery
-fast day-air-bc-crisbecq 23:50  # Bomber Command heavy bombers on a battery
-fast day-air-bc-stmartin 23:40  # Bomber Command heavy bombers on a battery
-fast day-air-bc-stmartin 00:05 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-merville 00:20 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-merville 00:40 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-pernelle 03:07 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-pernelle 03:30 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-maisy 03:27 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-maisy 03:50 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-pdh 03:47 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-pdh 04:10 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-longues 04:07 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-longues 04:30 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-montfleury 04:22 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-montfleury 04:45 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-houlgate 04:32 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-houlgate 04:55 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-ouistreham 04:50 +1  # Bomber Command heavy bombers on a battery
-fast day-air-bc-ouistreham 05:15 +1  # Bomber Command heavy bombers on a battery
-fast day-air-ninth-utah 05:55 +1  # Ninth Air Force medium bombers on Utah
-fast day-air-ninth-utah 06:24 +1  # Ninth Air Force medium bombers on Utah
-fast day-air-eighth-omaha 05:50 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-omaha 06:00 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-omaha 06:20 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-gold 06:30 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-gold 07:15 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-juno 06:30 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-juno 07:15 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-sword 06:30 +1  # Eighth Air Force heavy bombers
-fast day-air-eighth-sword 07:15 +1  # Eighth Air Force heavy bombers
-
-# Ships under way: 9-21 knots (280-640 m a minute), the speeds of transports,
-# cruisers and destroyers, above the check's marching pace.
-fast day-5-tb-flotilla 04:30 +1  # torpedo boats from Le Havre, about 20 knots
-fast day-svenner 04:30 +1  # destroyer moving to her bombardment position
-fast gj-ajax 04:30 +1  # cruiser to her bombardment position, about 13 knots
-fast gj-argonaut 04:30 +1  # cruiser to her bombardment position
-fast gj-orion 04:30 +1  # cruiser to her bombardment position
-fast gj-emerald 04:30 +1  # cruiser to her bombardment position
-fast gj-belfast 04:30 +1  # cruiser to her bombardment position
-fast gj-diadem 04:30 +1  # cruiser to her bombardment position
-fast gj-flores 04:30 +1  # gunboat to her bombardment position, about 15 knots
-fast gj-kempenfelt 04:30 +1  # destroyer to her bombardment position
-fast gj-algonquin 04:30 +1  # destroyer to her bombardment position
-fast gj-sioux 04:30 +1  # destroyer to her bombardment position
-fast gj-bulolo 04:30 +1  # headquarters ship to the lowering position, about 10 knots
-fast gj-lsi-g1 04:30 +1  # landing ships infantry to the lowering position
-fast gj-lsi-g2 04:30 +1  # landing ships infantry to the lowering position
-fast gj-lsi-j1 04:30 +1  # landing ships infantry to the lowering position
-fast gj-prince-david 04:30 +1  # landing ship infantry to the lowering position
-fast omaha-ancon 01:15 +1  # headquarters ship down Channel 3 to the transport area, about 9 knots
-fast omaha-chase 01:15 +1  # transport down Channel 3 to the transport area
-fast omaha-jefferson 01:15 +1  # transport down Channel 3 to the transport area
-fast omaha-frankford 08:50 +1  # destroyer closing the beach, about 20 knots
-fast omaha-frankford 17:55 +1  # destroyer moving along the coast
-fast sw-ship-largs 09:00 +1  # headquarters ship, about 12 knots
+# A headquarters drawn as a land unit, carried by boat.
 fast omaha-v-corps 20:30 +1  # Gerow's advance headquarters run in from the Ancon by boat, about 13 knots
-
-# Embarked: a headquarters aboard its ship.
-overlap omaha-v-corps × omaha-ancon  # V Corps headquarters is aboard USS Ancon until 20:30 (OB p. 38)
-
-# Allies, not enemies: the check takes every other side for an enemy.
-close omaha-arkansas × omaha-georges-leygues  # American and French ships of the Omaha bombardment group on passage
-close sw-3-para-bde-hq × sw-1-cdn-c  # British brigade HQ and its Canadian company at the Le Mesnil crossroads
 
 # Wide blocks the others cross by design.
 overlap omaha-2-116 × omaha-setf  # the Special Engineer Task Force is drawn as a 3.5 km strip along the whole beach
@@ -132,3 +40,4 @@ overlap gj-chaud × gj-fgh  # Fort Garry Horse with the Chaudières
 overlap gj-nnsh × gj-fgh  # Fort Garry Horse with the North Nova Scotias
 overlap gj-nnsh × gj-sherb  # Sherbrooke Fusiliers with the North Nova Scotias (the 9th Brigade's advance)
 overlap gj-fgh × gj-sherb  # two armoured regiments passing on the road south in the evening
+overlap gj-nshore × gj-48-cdo  # 48 Commando lands in the North Shore's sector at Saint-Aubin, just east of the strongpoint, and sets off for Langrune from there (Stacey p. 114; Ellis p. 183)
