@@ -34,6 +34,7 @@ Build them with the helpers from `./lib.mjs` (import { U, P, M, T } from './lib.
     - `note`: what the pop-up says at that time, with the source in brackets: `"Lands 2,000 yards south of the planned beach (Utah Beach to Cherbourg p. 43)."` or `null`.
     - `extra` (optional): `{ facing, frontage_m, depth_m, strength }`. `facing` in degrees clockwise from north (without it the unit faces the way it moves). `frontage_m`/`depth_m` carry on to later points until changed (lib.mjs writes them on every point).
 - `P(id, name, role, side, track, events)`: `track` is a list of `[time, [lon, lat]]` or `[time, '<unit id>']` (riding with that unit); `events` a list of `[time, kind, text, [lon, lat] | null]`, kinds `wounded`, `killed`, `captured`, `command`, `arrives`, `leaves`, `action`. A person riding with a unit that goes `gone` needs a `leaves` event. People off the map (Rommel at Herrlingen) are not given a track: put what they did into the moments or a unit's note instead.
+- `near(place, east, north)`: a point that many metres from a named place, for a unit set beside another at the same place (`near(SME, 200, -150)`), so the place stays named in the source.
 - `M(time, title, paragraphs, facts, view)`: a moment of the story. `paragraphs`: a list of strings, plain English, with sources in brackets; `facts`: a list of `[label, value]` or `[]`; `view`: `[lon, lat, km across]`, where the map should look. Two moments may not share a time.
 
 ## How to draw them
@@ -45,6 +46,7 @@ Build them with the helpers from `./lib.mjs` (import { U, P, M, T } from './lib.
   - Follow-up units: first point where they landed, at the time.
 - **Hold before a move.** Between points a unit moves in a straight line at an even pace. If it stood still and then moved, give a point where it stood (when it started moving), so it does not creep for hours.
 - **Sizes**: battalion about 400 × 150 m in line, 100 × 600 m in column; a company 150 × 60; a regiment or brigade 1,200 × 600; a division at rest (headquarters, reserve) 2,000 × 1,500. Ships: battleship `{ frontage_m: 32, depth_m: 175 }`, cruiser 20 × 170, destroyer 11 × 110, transport 18 × 140, LST 15 × 100; landing-craft waves 300 × 500. Aircraft are drawn as one plane per formation.
+- **Side by side**: two friendly blocks are not drawn over each other for long (`npm run tracks` finds them): units at one place stand beside or behind each other, a few hundred metres apart.
 - **Water**: a land unit must not stand in the sea after it has landed, nor in a river away from a bridge or ford (the validator warns of the sea and of a straight move across a big river).
 - **Positions** are to 4 decimals, of a named place you looked up (keep the place in the note). An estimate says so in the note ("place an estimate").
 - **German positions** before the landings: their posts, from the notes. Strongpoints (WN) are not units: they are drawn as features from the notes (list them in the module as `export const posts = [[id, name, [lon, lat], text, source]]`).

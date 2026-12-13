@@ -41,9 +41,9 @@ export const units = [
 
   // ---------------- The panzer reserve ----------------
   U('day-12ss-meyer', 'de', 'Battle group Kurt Meyer: 25th SS Panzergrenadier Regiment with the 12th SS Pz IV battalion (12th SS Panzer Division "Hitlerjugend")', '25 SS', 'armour', 'regiment', null, 'day-kurt-meyer', [
-    [T('6 15:00'), [-0.0300, 49.0200], 'formed',
+    [T('6 15:00'), [-0.0341, 49.0200], 'formed',
       'Near Saint-Pierre-sur-Dives on its way to the airborne bridgehead east of the Orne when it is ordered to turn west (Meyer, in Stacey p. 130).', { frontage_m: 300, depth_m: 4000 }],
-    [T('6 15:20'), [-0.0300, 49.0200], 'moving', 'Sets off west by secondary roads; Allied aircraft keep it in the ditches about four hours (Richter\'s recollection, Stacey pp. 129-130).'],
+    [T('6 15:20'), [-0.0341, 49.0200], 'moving', 'Sets off west by secondary roads; Allied aircraft keep it in the ditches about four hours (Richter\'s recollection, Stacey pp. 129-130).'],
     [T('6 23:30'), [-0.3000, 49.0900], 'moving', 'South of Caen, estimate (the route is from Meyer; the times are inferred).'],
     [T('7 01:00'), [-0.3819, 49.1192], 'moving', 'Crossing the Orne at Saint-André-sur-Orne toward the western edge of Caen (Stacey p. 130); the time is an estimate. Meyer himself is already at the 716th\'s bunker.'],
   ]),
@@ -159,8 +159,8 @@ export const units = [
     [T('6 01:55'), [-1.0500, 49.6100], 'gone', 'Out over the east coast and north (wp-en American airborne landings).'],
   ]),
   U('day-air-boston', 'us', 'Troop carriers, mission Boston: 82nd Airborne Division (369 C-47s, 10 serials)', 'Boston', 'aircraft', null, 6420, null, [
-    [T('6 01:40'), [-1.9300, 49.5300], 'moving', 'Same route over the sea as Albany (wp-en American airborne landings).', AIR],
-    [T('6 01:45'), [-1.8653, 49.5314], 'moving', 'Initial point "Peoria" near Flamanville (wp-en American airborne landings).'],
+    [T('6 01:30'), [-1.9300, 49.5300], 'moving', 'Same route over the sea as Albany (wp-en American airborne landings).', AIR],
+    [T('6 01:38'), [-1.8653, 49.5314], 'moving', 'Initial point "Peoria" near Flamanville (wp-en American airborne landings). Time inferred from the drop at 01:51, about 13 minutes on at drop speed.'],
     [T('6 01:51'), [-1.3300, 49.4150], 'engaged', 'Drops begin; the 505th on DZ O by Ste-Mère-Église, the most accurate of the night (wp-en American airborne landings). DZ centre an estimate.'],
     [T('6 02:42'), [-1.3900, 49.3950], 'engaged', 'Last serials over DZs N and T west of the Merderet (estimate); the 507th and 508th badly scattered.'],
     [T('6 02:58'), [-1.1500, 49.6100], 'gone', 'Out over the east coast and north.'],

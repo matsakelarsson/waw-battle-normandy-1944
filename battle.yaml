@@ -4512,7 +4512,7 @@ units:
     track:
       - t: 1944-06-06T15:00
         at:
-          - -0.03
+          - -0.0341
           - 49.02
         frontage_m: 300
         depth_m: 4000
@@ -4521,7 +4521,7 @@ units:
         facing: 0
       - t: 1944-06-06T15:20
         at:
-          - -0.03
+          - -0.0341
           - 49.02
         frontage_m: 300
         depth_m: 4000
@@ -5175,18 +5175,18 @@ units:
     type: aircraft
     strength: 6420
     track:
-      - t: 1944-06-06T01:40
+      - t: 1944-06-06T01:30
         at:
           - -1.93
           - 49.53
         state: moving
         note: Same route over the sea as Albany (wp-en American airborne landings).
-      - t: 1944-06-06T01:45
+      - t: 1944-06-06T01:38
         at:
           - -1.8653
           - 49.5314
         state: moving
-        note: Initial point "Peoria" near Flamanville (wp-en American airborne landings).
+        note: Initial point "Peoria" near Flamanville (wp-en American airborne landings). Time inferred from the drop at 01:51, about 13 minutes on at drop speed.
       - t: 1944-06-06T01:51
         at:
           - -1.33
@@ -6194,8 +6194,8 @@ units:
     track:
       - t: 1944-06-06T04:30
         at:
-          - -0.97
-          - 49.535
+          - -0.9695
+          - 49.5358
         frontage_m: 400
         depth_m: 600
         state: moving
@@ -6218,32 +6218,32 @@ units:
         note: Takes the fortification at la Madeleine (WN7) against light opposition (Utah Beach to Cherbourg p. 50). Time an estimate.
       - t: 1944-06-06T08:45
         at:
-          - -1.184
-          - 49.4205
+          - -1.1884
+          - 49.4177
         frontage_m: 100
         depth_m: 600
         state: moving
         note: After two or three hours clearing the beach area, turns north for Exit 3 (Utah Beach to Cherbourg p. 50).
       - t: 1944-06-06T10:00
         at:
-          - -1.1895
-          - 49.429
+          - -1.1876
+          - 49.4277
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Onto the Exit 3 causeway (WN8) under artillery fire (Utah Beach to Cherbourg p. 52). Time an estimate.
       - t: 1944-06-06T13:00
         at:
-          - -1.229
-          - 49.414
+          - -1.2319
+          - 49.4159
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Meets Cole's 3/502 at the west end of Exit 3 near Audouville-la-Hubert (Utah Beach to Cherbourg p. 18).
       - t: 1944-06-06T15:00
         at:
-          - -1.229
-          - 49.414
+          - -1.2319
+          - 49.4159
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -6345,7 +6345,7 @@ units:
       - t: 1944-06-06T16:00
         at:
           - -1.2255
-          - 49.3788
+          - 49.3797
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -6382,23 +6382,23 @@ units:
         note: Into the boats (landing craft, about 10 km/h to the beach) for the waves of about H+75 (Utah Beach to Cherbourg p. 50).
       - t: 1944-06-06T07:45
         at:
-          - -1.174
-          - 49.414
+          - -1.1711
+          - 49.4121
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Lands on Red Beach by WN5 and moves inland by Exit 2 with tanks and engineers (Utah Beach to Cherbourg pp. 50-51).
       - t: 1944-06-06T08:15
         at:
-          - -1.176
-          - 49.415
+          - -1.1745
+          - 49.416
         frontage_m: 100
         depth_m: 600
         state: moving
       - t: 1944-06-06T09:00
         at:
-          - -1.19
-          - 49.412
+          - -1.191
+          - 49.4114
         frontage_m: 100
         depth_m: 600
         state: engaged
@@ -6428,16 +6428,16 @@ units:
         state: moving
       - t: 1944-06-06T18:00
         at:
-          - -1.2965
-          - 49.385
+          - -1.2949
+          - 49.3825
         frontage_m: 400
         depth_m: 150
         state: formed
         note: Bivouacs north of les Forges, facing the high ground south of Ste-Mère-Église; a platoon of Co. K to Chef-du-Pont (Utah Beach to Cherbourg p. 53).
       - t: 1944-06-07T01:00
         at:
-          - -1.2965
-          - 49.385
+          - -1.2949
+          - 49.3825
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -6500,15 +6500,15 @@ units:
       - t: 1944-06-06T05:45
         at:
           - -0.96
-          - 49.54
+          - 49.5423
         frontage_m: 400
         depth_m: 600
         state: moving
         note: Into the boats (Utah Beach to Cherbourg p. 50).
       - t: 1944-06-06T07:45
         at:
-          - -1.177
-          - 49.419
+          - -1.178
+          - 49.4184
         frontage_m: 100
         depth_m: 600
         state: engaged
@@ -6571,15 +6571,15 @@ units:
         note: Into the boats.
       - t: 1944-06-06T10:00
         at:
-          - -1.178
-          - 49.42
+          - -1.1804
+          - 49.4216
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Lands on the northern beach about 10:00 (Utah Beach to Cherbourg p. 51).
       - t: 1944-06-06T10:30
         at:
-          - -1.179
+          - -1.1811
           - 49.421
         frontage_m: 100
         depth_m: 600
@@ -6595,15 +6595,15 @@ units:
         note: Two miles of water, often over their heads in ditches, about seven hours in the marsh (Utah Beach to Cherbourg pp. 51, 54). Place an estimate.
       - t: 1944-06-06T17:30
         at:
-          - -1.2363
-          - 49.4266
+          - -1.2373
+          - 49.426
         frontage_m: 100
         depth_m: 600
         state: moving
         note: On dry ground at St-Martin-de-Varreville (Utah Beach to Cherbourg p. 54). Time an estimate.
       - t: 1944-06-06T19:30
         at:
-          - -1.2586
+          - -1.2634
           - 49.4373
         frontage_m: 400
         depth_m: 150
@@ -6611,7 +6611,7 @@ units:
         note: Bivouac at St-Germain-de-Varreville (Utah Beach to Cherbourg p. 54).
       - t: 1944-06-07T01:00
         at:
-          - -1.2586
+          - -1.2634
           - 49.4373
         frontage_m: 400
         depth_m: 150
@@ -6626,16 +6626,16 @@ units:
     track:
       - t: 1944-06-06T08:00
         at:
-          - -0.97
-          - 49.53
+          - -0.9684
+          - 49.5275
         frontage_m: 400
         depth_m: 600
         state: moving
         note: Into the boats; landing craft to the beach, about 10 km/h.
       - t: 1944-06-06T10:00
         at:
-          - -1.1745
-          - 49.415
+          - -1.1732
+          - 49.4179
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -6650,8 +6650,8 @@ units:
         note: Into the floods, crossing the rear of the 8th Infantry on the Exit 3 road (Utah Beach to Cherbourg p. 51).
       - t: 1944-06-06T14:00
         at:
-          - -1.212
-          - 49.423
+          - -1.2088
+          - 49.4239
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -6706,8 +6706,8 @@ units:
         note: Wades through the flooded area like the 22nd (Utah Beach to Cherbourg p. 51).
       - t: 1944-06-06T19:00
         at:
-          - -1.245
-          - 49.433
+          - -1.2434
+          - 49.4305
         frontage_m: 400
         depth_m: 1500
         state: moving
@@ -6745,7 +6745,7 @@ units:
         note: The DD tanks swim in from 3,000 yd instead of 5,000 to save time (Utah Beach to Cherbourg p. 44; 1,500 yd in Balkoski). Place an estimate.
       - t: 1944-06-06T06:45
         at:
-          - -1.1755
+          - -1.1741
           - 49.416
         frontage_m: 500
         depth_m: 150
@@ -6753,8 +6753,8 @@ units:
         note: 28 of 32 DD tanks beach about 15 minutes after the first wave, with 16 Shermans and 8 dozers in wave 3; they "played little part in the assault" (Utah Beach to Cherbourg p. 60 n. 1).
       - t: 1944-06-06T08:30
         at:
-          - -1.176
-          - 49.415
+          - -1.1781
+          - 49.4195
         frontage_m: 60
         depth_m: 800
         state: moving
@@ -6768,8 +6768,8 @@ units:
         note: "On Exit 2 with 3/8: one tank mined, one knocked out by an AT gun, a third silences it (Utah Beach to Cherbourg pp. 51-52)."
       - t: 1944-06-06T13:00
         at:
-          - -1.2039
-          - 49.4009
+          - -1.2065
+          - 49.4002
         frontage_m: 60
         depth_m: 800
         state: moving
@@ -6807,24 +6807,24 @@ units:
         note: Army and Navy demolition teams in LCMs and LCVPs, under Maj. Herschel E. Linn; by landing craft, about 10 km/h (Utah Beach to Cherbourg p. 47).
       - t: 1944-06-06T06:40
         at:
-          - -1.175
-          - 49.4155
+          - -1.1761
+          - 49.4138
         frontage_m: 800
         depth_m: 100
         state: engaged
         note: Obstacles all found dry; all bands blown at once instead of 50-yd gaps (Utah Beach to Cherbourg pp. 47-48).
       - t: 1944-06-06T07:40
         at:
-          - -1.175
-          - 49.4155
+          - -1.1761
+          - 49.4138
         frontage_m: 800
         depth_m: 100
         state: formed
         note: The whole beach cleared in an hour; gaps blown in the sea wall. Of 400 men, 6 killed and 39 wounded (Utah Beach to Cherbourg p. 48).
       - t: 1944-06-07T01:00
         at:
-          - -1.176
-          - 49.415
+          - -1.1747
+          - 49.4147
         frontage_m: 800
         depth_m: 100
         state: formed
@@ -6855,7 +6855,7 @@ units:
       - t: 1944-06-06T18:30
         at:
           - -1.2965
-          - 49.385
+          - 49.3864
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -6863,7 +6863,7 @@ units:
       - t: 1944-06-06T18:50
         at:
           - -1.2965
-          - 49.385
+          - 49.3864
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -6877,16 +6877,16 @@ units:
         note: Two attacks on the Fauville ridge turned back; three tanks lost (Utah Beach to Cherbourg pp. 53-54; Cross-Channel Attack p. 329). Place an estimate.
       - t: 1944-06-06T21:00
         at:
-          - -1.298
-          - 49.386
+          - -1.2987
+          - 49.3828
         frontage_m: 150
         depth_m: 60
         state: formed
         note: Gathers glider men into a line for the night near les Forges (Utah Beach to Cherbourg p. 54).
       - t: 1944-06-07T01:00
         at:
-          - -1.298
-          - 49.386
+          - -1.2987
+          - 49.3828
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -6954,16 +6954,16 @@ units:
     track:
       - t: 1944-06-06T12:00
         at:
-          - -1.176
-          - 49.4165
+          - -1.1745
+          - 49.4155
         frontage_m: 150
         depth_m: 60
         state: formed
         note: "Barton orders Exit 2 cleared for antitank guns at noon (Utah Beach to Cherbourg p. 52); when he landed is not stated: an estimate."
       - t: 1944-06-06T16:00
         at:
-          - -1.176
-          - 49.4165
+          - -1.1745
+          - 49.4155
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -7001,8 +7001,8 @@ units:
         note: Serial 9 drops at 00:55 on and around DZ A; Cassidy lands near St-Germain-de-Varreville (Warren p. 37; Utah Beach to Cherbourg p. 18). The sticks are scattered.
       - t: 1944-06-06T04:00
         at:
-          - -1.247
-          - 49.4265
+          - -1.2488
+          - 49.4236
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -7010,8 +7010,8 @@ units:
         note: Command post at the empty crossroads house "W" west of St-Martin-de-Varreville; Exit 4 reported clear (Utah Beach to Cherbourg p. 18). Place an estimate.
       - t: 1944-06-06T11:00
         at:
-          - -1.247
-          - 49.4265
+          - -1.2488
+          - 49.4236
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -7074,7 +7074,7 @@ units:
       - t: 1944-06-06T00:48
         at:
           - -1.24
-          - 49.38
+          - 49.3809
         frontage_m: 400
         depth_m: 150
         state: routed
@@ -7082,7 +7082,7 @@ units:
       - t: 1944-06-06T08:00
         at:
           - -1.24
-          - 49.38
+          - 49.3809
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -7146,24 +7146,24 @@ units:
         note: The St-Martin-de-Varreville battery is wrecked and deserted; Cole splits his men for Exits 3 and 4 (Utah Beach to Cherbourg p. 18).
       - t: 1944-06-06T07:30
         at:
-          - -1.229
-          - 49.414
+          - -1.2277
+          - 49.4143
         frontage_m: 150
         depth_m: 60
         state: formed
         note: Holds the west end of Exit 3 near Audouville-la-Hubert (Utah Beach to Cherbourg p. 18).
       - t: 1944-06-06T09:30
         at:
-          - -1.229
-          - 49.414
+          - -1.2277
+          - 49.4143
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: "Germans retreating over the causeway from the beach: 50-75 shot down, no American loss (Utah Beach to Cherbourg p. 18)."
       - t: 1944-06-06T13:00
         at:
-          - -1.229
-          - 49.414
+          - -1.2277
+          - 49.4143
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -7171,8 +7171,8 @@ units:
         note: Contact with 1/8 coming up the causeway; 250 men by night (Utah Beach to Cherbourg p. 18).
       - t: 1944-06-07T01:00
         at:
-          - -1.229
-          - 49.414
+          - -1.2277
+          - 49.4143
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -7194,8 +7194,8 @@ units:
         note: "Serial 10 drops at 01:08, badly scattered; only one of six howitzers recovered (Warren p. 37; Cross-Channel Attack p. 280). Drop-zone centre: the sticks were scattered for miles around (place an estimate of the zone; the map shows the scatter, not a landing point)."
       - t: 1944-06-06T06:00
         at:
-          - -1.2582
-          - 49.4413
+          - -1.2569
+          - 49.4416
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -7203,8 +7203,8 @@ units:
         note: About 50-85 men with one howitzer near Foucarville, fighting as infantry (Cross-Channel Attack p. 280; 101st report).
       - t: 1944-06-07T01:00
         at:
-          - -1.2582
-          - 49.4413
+          - -1.2569
+          - 49.4416
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -7220,7 +7220,7 @@ units:
       - t: 1944-06-06T01:14
         at:
           - -1.244
-          - 49.3755
+          - 49.3773
         frontage_m: 400
         depth_m: 150
         state: routed
@@ -7260,23 +7260,23 @@ units:
         note: Patch and Raudstein overrun the 105-mm battery at Holdy; one of four guns saved (Utah Beach to Cherbourg p. 23). Time an estimate.
       - t: 1944-06-06T14:00
         at:
-          - -1.2255
-          - 49.3788
+          - -1.2221
+          - 49.3766
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Into Ste-Marie-du-Mont from the west as the 4th Division enters from the east (Utah Beach to Cherbourg p. 23). Time an estimate.
       - t: 1944-06-06T16:00
         at:
-          - -1.2255
-          - 49.3788
+          - -1.2221
+          - 49.3766
         frontage_m: 400
         depth_m: 150
         state: moving
       - t: 1944-06-06T19:00
         at:
-          - -1.2453
-          - 49.3732
+          - -1.2479
+          - 49.3725
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -7284,8 +7284,8 @@ units:
         note: With Strayer's men, Sink has about 650 by evening (350 in the 101st's report) (Utah Beach to Cherbourg p. 23).
       - t: 1944-06-07T01:00
         at:
-          - -1.2453
-          - 49.3732
+          - -1.2479
+          - 49.3725
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -7572,8 +7572,8 @@ units:
     track:
       - t: 1944-06-06T01:34
         at:
-          - -1.245
-          - 49.344
+          - -1.2445
+          - 49.3432
         frontage_m: 400
         depth_m: 150
         state: routed
@@ -7659,8 +7659,8 @@ units:
         note: Serial 13 at 01:20; three planes shot down. Ewell lands just south of Ste-Marie-du-Mont with 90 of his men and 60 of division HQ (Warren p. 41; Utah Beach to Cherbourg p. 21).
       - t: 1944-06-06T04:00
         at:
-          - -1.2632
-          - 49.3723
+          - -1.2619
+          - 49.3726
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -7668,8 +7668,8 @@ units:
         note: About 300 of the battalion and division HQ assemble; the division command post opens at Hiesville (Cross-Channel Attack p. 283). Time an estimate.
       - t: 1944-06-06T06:00
         at:
-          - -1.2632
-          - 49.3723
+          - -1.2619
+          - 49.3726
         frontage_m: 100
         depth_m: 300
         state: moving
@@ -7677,15 +7677,15 @@ units:
         note: Ewell leaves for Pouppeville with about 40 riflemen and HQ men; Taylor and McAuliffe go with him (Utah Beach to Cherbourg p. 22).
       - t: 1944-06-06T08:00
         at:
-          - -1.1918
-          - 49.3849
+          - -1.1938
+          - 49.3845
         frontage_m: 100
         depth_m: 300
         state: engaged
         note: Attacks 60-70 men of the 1058th Grenadiers; three hours of house-to-house fighting (Cross-Channel Attack p. 283).
       - t: 1944-06-06T12:00
         at:
-          - -1.1918
+          - -1.1932
           - 49.3849
         frontage_m: 100
         depth_m: 300
@@ -7693,7 +7693,7 @@ units:
         note: "The German commander surrenders: 18 American casualties, 25 German, 38 prisoners; link-up with 2/8 (Utah Beach to Cherbourg p. 22)."
       - t: 1944-06-06T13:30
         at:
-          - -1.1918
+          - -1.1932
           - 49.3849
         frontage_m: 100
         depth_m: 300
@@ -7701,8 +7701,8 @@ units:
         note: Relieved by 2/8 (Utah Beach to Cherbourg p. 53).
       - t: 1944-06-06T17:00
         at:
-          - -1.2632
-          - 49.3723
+          - -1.2617
+          - 49.3713
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -7710,8 +7710,8 @@ units:
         note: Back at the division CP; about 120 of the battalion there at midnight (101st report).
       - t: 1944-06-07T01:00
         at:
-          - -1.2632
-          - 49.3723
+          - -1.2617
+          - 49.3713
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -7725,7 +7725,7 @@ units:
     track:
       - t: 1944-06-06T04:00
         at:
-          - -1.27
+          - -1.2748
           - 49.376
         frontage_m: 1500
         depth_m: 1500
@@ -7733,7 +7733,7 @@ units:
         note: 49 Wacos released at 03:54 over LZ E; only 6 land on it, 10 near les Forges, the rest scattered; nearly all crash. 5 killed, Pratt among them (Warren pp. 63-64).
       - t: 1944-06-06T06:00
         at:
-          - -1.27
+          - -1.2748
           - 49.376
         frontage_m: 1500
         depth_m: 1500
@@ -7742,7 +7742,7 @@ units:
       - t: 1944-06-06T12:00
         at:
           - -1.2632
-          - 49.3723
+          - 49.3732
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -7751,7 +7751,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -1.2632
-          - 49.3723
+          - 49.3732
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -7804,8 +7804,8 @@ units:
     track:
       - t: 1944-06-06T01:55
         at:
-          - -1.338
-          - 49.418
+          - -1.3356
+          - 49.4164
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -7885,16 +7885,16 @@ units:
         note: Turns east too soon through the hedgerows, comes out on the road ahead of the Germans and destroys a convoy with Gammon grenades (Utah Beach to Cherbourg p. 34). Place an estimate.
       - t: 1944-06-06T13:30
         at:
-          - -1.3166
-          - 49.406
+          - -1.3161
+          - 49.4052
         frontage_m: 150
         depth_m: 60
         state: formed
         note: Back in the perimeter.
       - t: 1944-06-06T13:45
         at:
-          - -1.3166
-          - 49.406
+          - -1.3161
+          - 49.4052
         frontage_m: 150
         depth_m: 60
         state: gone
@@ -7911,7 +7911,7 @@ units:
       - t: 1944-06-06T01:50
         at:
           - -1.338
-          - 49.418
+          - 49.4194
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -7928,7 +7928,7 @@ units:
       - t: 1944-06-06T06:14
         at:
           - -1.33
-          - 49.424
+          - 49.4276
         frontage_m: 100
         depth_m: 600
         state: formed
@@ -7936,7 +7936,7 @@ units:
       - t: 1944-06-06T09:35
         at:
           - -1.33
-          - 49.424
+          - 49.4276
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -8027,8 +8027,8 @@ units:
     track:
       - t: 1944-06-06T02:00
         at:
-          - -1.338
-          - 49.418
+          - -1.3399
+          - 49.4167
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -8051,7 +8051,7 @@ units:
         note: At the railway crossing on the la Fière road at dawn (Utah Beach to Cherbourg p. 37). Place an estimate.
       - t: 1944-06-06T05:30
         at:
-          - -1.359
+          - -1.3631
           - 49.402
         frontage_m: 400
         depth_m: 150
@@ -8059,8 +8059,8 @@ units:
         note: Pinned by machine guns 300 yd short of the bridge (Utah Beach to Cherbourg pp. 37-38).
       - t: 1944-06-06T15:00
         at:
-          - -1.361
-          - 49.4015
+          - -1.3628
+          - 49.4044
         facing: 270
         frontage_m: 400
         depth_m: 150
@@ -8068,8 +8068,8 @@ units:
         note: The whole battalion in line at the bridge; Co. A's bazookas knock out two tanks on the causeway (Utah Beach to Cherbourg p. 39).
       - t: 1944-06-06T19:30
         at:
-          - -1.361
-          - 49.4015
+          - -1.3628
+          - 49.4044
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -8077,8 +8077,8 @@ units:
         facing: 270
       - t: 1944-06-07T01:00
         at:
-          - -1.361
-          - 49.4015
+          - -1.3628
+          - 49.4044
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -8129,8 +8129,8 @@ units:
         note: Ridgway orders Lindquist to organise the 400 men of all regiments and take the bridge (Cross-Channel Attack p. 291; Utah Beach to Cherbourg p. 38).
       - t: 1944-06-06T12:00
         at:
-          - -1.361
-          - 49.4018
+          - -1.3597
+          - 49.4021
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -8203,7 +8203,7 @@ units:
       - t: 1944-06-06T02:35
         at:
           - -1.38
-          - 49.42
+          - 49.4214
         frontage_m: 400
         depth_m: 150
         state: routed
@@ -8261,16 +8261,16 @@ units:
         note: Stripped to a platoon to save la Fière (Utah Beach to Cherbourg p. 40).
       - t: 1944-06-06T20:00
         at:
-          - -1.36
-          - 49.403
+          - -1.3574
+          - 49.4024
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Maloney brings 200 men into the 1/505 line at la Fière (Utah Beach to Cherbourg p. 39).
       - t: 1944-06-07T01:00
         at:
-          - -1.36
-          - 49.403
+          - -1.3574
+          - 49.4024
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -8285,16 +8285,16 @@ units:
     track:
       - t: 1944-06-06T17:00
         at:
-          - -1.347
-          - 49.3855
+          - -1.3457
+          - 49.3852
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: Capt. Roy E. Creek's 34 men hold the east end of the Chef-du-Pont bridge; a field gun across the river cuts them to 20 (Utah Beach to Cherbourg p. 40). Bridge place an estimate.
       - t: 1944-06-06T18:30
         at:
-          - -1.347
-          - 49.3855
+          - -1.3457
+          - 49.3852
         frontage_m: 150
         depth_m: 60
         state: engaged
@@ -8455,16 +8455,16 @@ units:
         note: In the noon attack, south of the road (Utah Beach to Cherbourg p. 38).
       - t: 1944-06-06T13:45
         at:
-          - -1.3709
-          - 49.4032
+          - -1.3699
+          - 49.4026
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: Crosses the causeway and meets Levy's patrol at Cauquigny (Utah Beach to Cherbourg p. 38; "in two hours", Cross-Channel Attack p. 292).
       - t: 1944-06-06T14:15
         at:
-          - -1.3709
-          - 49.4032
+          - -1.3699
+          - 49.4026
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -8489,7 +8489,7 @@ units:
       - t: 1944-06-06T02:30
         at:
           - -1.38
-          - 49.42
+          - 49.4209
         frontage_m: 150
         depth_m: 60
         state: routed
@@ -8666,7 +8666,7 @@ units:
       - t: 1944-06-06T21:10
         at:
           - -1.3
-          - 49.387
+          - 49.3902
         frontage_m: 2000
         depth_m: 1500
         state: engaged
@@ -8674,7 +8674,7 @@ units:
       - t: 1944-06-06T22:30
         at:
           - -1.3
-          - 49.387
+          - 49.3902
         frontage_m: 2000
         depth_m: 1500
         state: moving
@@ -8976,8 +8976,8 @@ units:
         note: Co. I's blow on its flank makes it overrate the Americans and withdraw (Utah Beach to Cherbourg p. 34).
       - t: 1944-06-06T13:30
         at:
-          - -1.312
-          - 49.397
+          - -1.3139
+          - 49.3974
         facing: 20
         frontage_m: 400
         depth_m: 300
@@ -8985,8 +8985,8 @@ units:
         note: Dug in on the ridge at Fauville, 1,500 yd south of the town; beats off Raff in the evening (Utah Beach to Cherbourg pp. 34, 53).
       - t: 1944-06-07T01:00
         at:
-          - -1.312
-          - 49.397
+          - -1.3139
+          - 49.3974
         frontage_m: 400
         depth_m: 300
         state: formed
@@ -9170,39 +9170,39 @@ units:
     track:
       - t: 1944-06-05T23:00
         at:
-          - -1.1918
-          - 49.3849
+          - -1.1929
+          - 49.3832
         frontage_m: 150
         depth_m: 60
         state: formed
         note: 60-70 men of the 1058th hold Pouppeville at the inland end of Exit 1 (Utah Beach to Cherbourg p. 22).
-        facing: 120
+        facing: 115
       - t: 1944-06-06T08:00
         at:
-          - -1.1918
-          - 49.3849
+          - -1.1929
+          - 49.3832
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: Attacked by Ewell's paratroops; resists without determination (Cross-Channel Attack p. 283).
-        facing: 120
+        facing: 115
       - t: 1944-06-06T12:00
         at:
-          - -1.1918
-          - 49.3849
+          - -1.1929
+          - 49.3832
         frontage_m: 150
         depth_m: 60
         state: destroyed
         note: "The commander surrenders: 25 casualties, 38 prisoners; the rest run toward the beach and give up to the 8th Infantry (Utah Beach to Cherbourg p. 22)."
-        facing: 120
+        facing: 115
       - t: 1944-06-06T12:15
         at:
-          - -1.1918
-          - 49.3849
+          - -1.1929
+          - 49.3832
         frontage_m: 150
         depth_m: 60
         state: gone
-        facing: 120
+        facing: 115
   - id: utah-de-1058
     side: de
     name: Grenadier-Regiment 1058 (main body)
@@ -9307,8 +9307,8 @@ units:
         note: Counterattacks to wipe out the paratroops west of the river (Cross-Channel Attack pp. 292-293).
       - t: 1944-06-06T14:30
         at:
-          - -1.3709
-          - 49.4032
+          - -1.3729
+          - 49.4029
         facing: 90
         frontage_m: 800
         depth_m: 400
@@ -9411,8 +9411,8 @@ units:
         facing: 65
       - t: 1944-06-06T14:30
         at:
-          - -1.376
-          - 49.402
+          - -1.3779
+          - 49.4007
         frontage_m: 300
         depth_m: 200
         state: engaged
@@ -9434,25 +9434,25 @@ units:
     track:
       - t: 1944-06-06T05:00
         at:
-          - -1.3
+          - -1.3034
           - 49.27
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Ordered to assemble south-west of Carentan (Cross-Channel Attack p. 298). Place an estimate.
-        facing: 40
+        facing: 45
       - t: 1944-06-06T13:00
         at:
-          - -1.2742
-          - 49.3355
+          - -1.2705
+          - 49.3349
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Up to St-Côme-du-Mont. Time an estimate.
       - t: 1944-06-06T18:00
         at:
-          - -1.2742
-          - 49.3355
+          - -1.2705
+          - 49.3349
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -9530,8 +9530,8 @@ units:
     track:
       - t: 1944-06-06T05:00
         at:
-          - -1.295
-          - 49.268
+          - -1.2918
+          - 49.2671
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -9540,7 +9540,7 @@ units:
       - t: 1944-06-06T13:00
         at:
           - -1.2742
-          - 49.3355
+          - 49.3323
         frontage_m: 100
         depth_m: 600
         state: formed
@@ -9548,7 +9548,7 @@ units:
       - t: 1944-06-06T18:00
         at:
           - -1.2742
-          - 49.3355
+          - 49.3323
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -9677,16 +9677,16 @@ units:
     track:
       - t: 1944-06-06T11:30
         at:
-          - -0.864
-          - 49.3655
+          - -0.8629
+          - 49.3672
         frontage_m: 300
         depth_m: 200
         state: formed
         note: Advance command post under Brig. Gen. Wyman in the entrance of the E-1 draw; time an estimate (OB pp. 85, 101).
       - t: 1944-06-06T19:00
         at:
-          - -0.864
-          - 49.3655
+          - -0.8629
+          - 49.3672
         frontage_m: 300
         depth_m: 200
         state: formed
@@ -9760,7 +9760,7 @@ units:
       - t: 1944-06-06T08:00
         at:
           - -0.9042
-          - 49.3798
+          - 49.3805
         frontage_m: 150
         depth_m: 60
         state: routed
@@ -9768,7 +9768,7 @@ units:
       - t: 1944-06-06T14:00
         at:
           - -0.9042
-          - 49.3798
+          - 49.3805
         frontage_m: 150
         depth_m: 60
         state: routed
@@ -9799,16 +9799,16 @@ units:
         note: B Company lands scattered over a mile either side of the Vierville draw; D follows in fragments; the command group lands under the cliffs west of Dog Green (OB pp. 50–51).
       - t: 1944-06-06T07:30
         at:
-          - -0.907
-          - 49.3815
+          - -0.9094
+          - 49.3799
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Headquarters pinned under the cliffs by snipers most of the day; B and D remnants mixed with A at the water (OB p. 51).
       - t: 1944-06-06T16:00
         at:
-          - -0.907
-          - 49.3815
+          - -0.9094
+          - 49.3799
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -9823,8 +9823,8 @@ units:
         note: Commander reports to Canham southwest of Vierville; place an estimate (OB p. 95).
       - t: 1944-06-07T00:30
         at:
-          - -0.911
-          - 49.3722
+          - -0.9102
+          - 49.3709
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -9871,16 +9871,16 @@ units:
         note: Bangalore gap in the wire across the promenade road (Pvt. Lambert killed, 2d Lt. Schwartz fires it) (OB p. 61).
       - t: 1944-06-06T08:30
         at:
-          - -0.891
-          - 49.373
+          - -0.8902
+          - 49.3717
         frontage_m: 150
         depth_m: 60
         state: formed
         note: On top of the bluff, a few hundred yards into the fields, about six casualties since the wall (OB p. 61).
       - t: 1944-06-06T10:10
         at:
-          - -0.891
-          - 49.373
+          - -0.8902
+          - 49.3717
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -9903,16 +9903,16 @@ units:
         note: Enters Vierville with B/5th Rangers, Cota close behind; no resistance (OB p. 94).
       - t: 1944-06-06T11:50
         at:
-          - -0.912
-          - 49.3758
+          - -0.9135
+          - 49.3768
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: 500 yards west of Vierville on the coast road, stopped by hedgerow machine guns (OB p. 94).
       - t: 1944-06-07T00:30
         at:
-          - -0.912
-          - 49.3758
+          - -0.9135
+          - 49.3768
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -9968,8 +9968,8 @@ units:
         note: Bingham's group works east along the beach (OB p. 97).
       - t: 1944-06-06T12:00
         at:
-          - -0.8775
-          - 49.3645
+          - -0.877
+          - 49.366
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -9977,7 +9977,7 @@ units:
       - t: 1944-06-07T00:30
         at:
           - -0.879
-          - 49.3628
+          - 49.3642
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -10002,7 +10002,7 @@ units:
       - t: 1944-06-06T06:31
         at:
           - -0.846
-          - 49.365
+          - 49.3632
         frontage_m: 150
         depth_m: 60
         state: engaged
@@ -10027,23 +10027,23 @@ units:
       - t: 1944-06-06T08:45
         at:
           - -0.8345
-          - 49.3555
+          - 49.3564
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: With Klenk's party of L/16 below the F-1 strongpoint (WN60) (OB p. 75).
       - t: 1944-06-06T09:30
         at:
-          - -0.852
-          - 49.36
+          - -0.8507
+          - 49.3603
         frontage_m: 150
         depth_m: 60
         state: moving
         note: Two sections follow G/16 inland; place an estimate (OB p. 98).
       - t: 1944-06-06T12:30
         at:
-          - -0.853
-          - 49.3505
+          - -0.8512
+          - 49.3534
         frontage_m: 150
         depth_m: 60
         state: engaged
@@ -10180,8 +10180,8 @@ units:
     track:
       - t: 1944-06-06T05:15
         at:
-          - -0.9
-          - 49.552
+          - -0.9013
+          - 49.5541
         frontage_m: 300
         depth_m: 500
         state: moving
@@ -10212,8 +10212,8 @@ units:
         note: Lands on the edge of Dog Green; one of five craft sunk by a mine (OB p. 53).
       - t: 1944-06-06T07:40
         at:
-          - -0.8965
-          - 49.377
+          - -0.8955
+          - 49.3764
         frontage_m: 150
         depth_m: 60
         state: engaged
@@ -10237,16 +10237,16 @@ units:
         note: With the 5th Rangers along the coast road toward Vierville; place an estimate (OB p. 93).
       - t: 1944-06-06T15:00
         at:
-          - -0.905
-          - 49.3742
+          - -0.9035
+          - 49.3752
         frontage_m: 150
         depth_m: 60
         state: formed
         note: In Vierville; time an estimate (OB p. 93).
       - t: 1944-06-06T21:00
         at:
-          - -0.905
-          - 49.3742
+          - -0.9035
+          - 49.3752
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -10254,7 +10254,7 @@ units:
       - t: 1944-06-07T00:30
         at:
           - -0.91
-          - 49.3725
+          - 49.3752
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -10278,8 +10278,8 @@ units:
         note: Lowered into 14 LCAs (Ranger Force B); place an estimate.
       - t: 1944-06-06T07:00
         at:
-          - -0.896
-          - 49.412
+          - -0.8927
+          - 49.4125
         frontage_m: 400
         depth_m: 600
         state: moving
@@ -10366,16 +10366,16 @@ units:
         note: Moves west to C/116; time an estimate.
       - t: 1944-06-06T17:00
         at:
-          - -0.911
-          - 49.3756
+          - -0.9155
+          - 49.3744
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Comes up to C/116 west of Vierville; an attack is planned, then called off (OB p. 94).
       - t: 1944-06-06T21:00
         at:
-          - -0.911
-          - 49.3756
+          - -0.9155
+          - 49.3744
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -10398,8 +10398,8 @@ units:
     track:
       - t: 1944-06-06T08:30
         at:
-          - -0.8905
-          - 49.3732
+          - -0.89
+          - 49.3724
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -10553,7 +10553,7 @@ units:
       - t: 1944-06-06T08:10
         at:
           - -0.988
-          - 49.3905
+          - 49.3911
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -10561,7 +10561,7 @@ units:
       - t: 1944-06-06T21:00
         at:
           - -0.988
-          - 49.3905
+          - 49.3911
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -10642,7 +10642,7 @@ units:
       - t: 1944-06-06T12:30
         at:
           - -0.8495
-          - 49.349
+          - 49.3522
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -10650,7 +10650,7 @@ units:
       - t: 1944-06-07T00:30
         at:
           - -0.8495
-          - 49.349
+          - 49.3522
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -10690,8 +10690,8 @@ units:
         note: Gap blown in the wire above the shingle; held by mines at the foot of the slope (OB p. 66).
       - t: 1944-06-06T08:30
         at:
-          - -0.855
-          - 49.3602
+          - -0.8545
+          - 49.3594
         frontage_m: 60
         depth_m: 30
         state: moving
@@ -10731,8 +10731,8 @@ units:
         note: At the coastal highway with Hicks's 50 men of E (OB p. 100).
       - t: 1944-06-06T16:00
         at:
-          - -0.852
-          - 49.3492
+          - -0.8538
+          - 49.3513
         frontage_m: 60
         depth_m: 30
         state: formed
@@ -10787,16 +10787,16 @@ units:
         note: B and C on the crest (OB p. 73).
       - t: 1944-06-06T13:00
         at:
-          - -0.854
-          - 49.3505
+          - -0.8572
+          - 49.3528
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: B and C at the coastal highway near the German bivouac, clearing snipers (OB p. 100).
       - t: 1944-06-06T22:00
         at:
-          - -0.8545
-          - 49.348
+          - -0.8579
+          - 49.3502
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -10924,15 +10924,15 @@ units:
         note: A Company's LCTs and the surviving DDs run in; two of A's tanks lost far out (OB p. 42).
       - t: 1944-06-06T06:30
         at:
-          - -0.856
-          - 49.3655
+          - -0.8526
+          - 49.3677
         frontage_m: 800
         depth_m: 50
         state: engaged
         note: The surviving third of the battalion lands between E-1 and E-3 and fights from the water's edge (OB p. 42).
       - t: 1944-06-06T10:50
         at:
-          - -0.852
+          - -0.8492
           - 49.364
         frontage_m: 800
         depth_m: 50
@@ -10948,8 +10948,8 @@ units:
         note: Only three arrive; two knocked out going up E-3 (OB p. 81).
       - t: 1944-06-06T16:45
         at:
-          - -0.862
-          - 49.3655
+          - -0.8575
+          - 49.3667
         frontage_m: 200
         depth_m: 50
         state: moving
@@ -10996,23 +10996,23 @@ units:
         note: B (Dog Green) loses its commander's LCT and 8 of 16 tanks; C on Dog White and A with eight dozers on Dog Red/Easy Green land intact (OB pp. 31–32, 42).
       - t: 1944-06-06T09:30
         at:
-          - -0.896
-          - 49.377
+          - -0.8915
+          - 49.3782
         frontage_m: 2500
         depth_m: 50
         state: engaged
         note: Along the shingle and promenade road firing at the bluffs; Carmick shoots where they shoot (OB p. 81).
       - t: 1944-06-06T20:30
         at:
-          - -0.904
-          - 49.379
+          - -0.8985
+          - 49.3784
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Up the D-1 exit toward Vierville; time an estimate (OB p. 106).
       - t: 1944-06-06T21:30
         at:
-          - -0.902
+          - -0.8986
           - 49.373
         frontage_m: 400
         depth_m: 300
@@ -11125,8 +11125,8 @@ units:
         note: First wave past the line of departure; congestion off Easy Red (OB p. 81).
       - t: 1944-06-06T10:15
         at:
-          - -0.866
-          - 49.3675
+          - -0.8634
+          - 49.365
         frontage_m: 1200
         depth_m: 600
         state: engaged
@@ -11134,15 +11134,15 @@ units:
       - t: 1944-06-06T11:30
         at:
           - -0.864
-          - 49.366
+          - 49.3637
         frontage_m: 1200
         depth_m: 600
         state: engaged
         note: "With a destroyer, takes the last pillbox at E-1: 20 prisoners (OB p. 83)."
       - t: 1944-06-06T13:00
         at:
-          - -0.86
-          - 49.364
+          - -0.8582
+          - 49.3611
         frontage_m: 1200
         depth_m: 600
         state: moving
@@ -11150,7 +11150,7 @@ units:
       - t: 1944-06-06T15:00
         at:
           - -0.854
-          - 49.352
+          - 49.347
         frontage_m: 1200
         depth_m: 600
         state: engaged
@@ -11158,7 +11158,7 @@ units:
       - t: 1944-06-07T00:30
         at:
           - -0.848
-          - 49.346
+          - 49.3428
         frontage_m: 1200
         depth_m: 600
         state: formed
@@ -11181,8 +11181,8 @@ units:
         note: LCIs miss their control vessel for Dog Red and Easy Green and head east (OB p. 84).
       - t: 1944-06-06T11:45
         at:
-          - -0.8655
-          - 49.3676
+          - -0.865
+          - 49.3636
         frontage_m: 1200
         depth_m: 600
         state: engaged
@@ -11197,8 +11197,8 @@ units:
         note: Off the beach, mostly east of the draw, men hand-carrying their heavy weapons (OB pp. 85, 97–98).
       - t: 1944-06-06T16:00
         at:
-          - -0.8745
-          - 49.3605
+          - -0.8729
+          - 49.358
         frontage_m: 1200
         depth_m: 600
         state: engaged
@@ -11206,7 +11206,7 @@ units:
       - t: 1944-06-06T21:30
         at:
           - -0.879
-          - 49.3548
+          - 49.3566
         frontage_m: 1200
         depth_m: 600
         state: formed
@@ -11261,8 +11261,8 @@ units:
         note: Battalions start inland; time an estimate (OB p. 101).
       - t: 1944-06-07T00:30
         at:
-          - -0.88
-          - 49.351
+          - -0.8789
+          - 49.3493
         frontage_m: 1200
         depth_m: 600
         state: moving
@@ -11365,8 +11365,8 @@ units:
     track:
       - t: 1944-06-05T23:00
         at:
-          - -0.848
-          - 49.3595
+          - -0.843
+          - 49.3618
         facing: 340
         frontage_m: 2600
         depth_m: 200
@@ -11374,8 +11374,8 @@ units:
         note: WN65 and WN64 at E-1, WN62 and WN61 at E-3, WN60 at F-1; artillery observers of AR 352 in WN61 and WN62 (de Wikipedia).
       - t: 1944-06-06T06:30
         at:
-          - -0.848
-          - 49.3595
+          - -0.843
+          - 49.3618
         frontage_m: 2600
         depth_m: 200
         state: engaged
@@ -11383,8 +11383,8 @@ units:
         facing: 340
       - t: 1944-06-06T09:00
         at:
-          - -0.848
-          - 49.3595
+          - -0.843
+          - 49.3618
         frontage_m: 1800
         depth_m: 200
         state: engaged
@@ -11393,8 +11393,8 @@ units:
         facing: 340
       - t: 1944-06-06T11:30
         at:
-          - -0.8476
-          - 49.36
+          - -0.8438
+          - 49.361
         frontage_m: 400
         depth_m: 200
         state: engaged
@@ -11402,8 +11402,8 @@ units:
         note: WN64 and WN65 at E-1 gone; WN62 at E-3 still firing (OB pp. 71, 83).
       - t: 1944-06-06T15:00
         at:
-          - -0.8476
-          - 49.36
+          - -0.8438
+          - 49.361
         frontage_m: 400
         depth_m: 200
         state: destroyed
@@ -11437,8 +11437,8 @@ units:
         facing: 5
       - t: 1944-06-06T09:00
         at:
-          - -0.87
-          - 49.356
+          - -0.8719
+          - 49.3515
         frontage_m: 2500
         depth_m: 1500
         state: engaged
@@ -11446,15 +11446,15 @@ units:
       - t: 1944-06-06T18:00
         at:
           - -0.87
-          - 49.352
+          - 49.3552
         frontage_m: 2500
         depth_m: 1500
         state: engaged
         note: Still holding Saint-Laurent and Colleville; reports infiltration to the line Colleville–Louvières–Asnières (OB p. 113, German time adjusted).
       - t: 1944-06-06T23:00
         at:
-          - -0.885
-          - 49.342
+          - -0.8805
+          - 49.3446
         frontage_m: 2500
         depth_m: 1500
         state: engaged
@@ -11494,8 +11494,8 @@ units:
         note: 'Counterattacks at Colleville: G/16 fights on the defensive until about 15:00, "the nearest approach on D Day to a German counterattack made in any strength" (OB p. 98). Reported stopped with heavy losses (Harrison p. 330).'
       - t: 1944-06-06T19:00
         at:
-          - -0.847
-          - 49.346
+          - -0.846
+          - 49.3454
         frontage_m: 600
         depth_m: 200
         state: moving
@@ -11503,8 +11503,8 @@ units:
         note: Falls back toward Formigny, where it is on 7 June; time an estimate (en Wikipedia). Harrison p. 338 contradicts himself on this battalion.
       - t: 1944-06-06T21:00
         at:
-          - -0.895
-          - 49.338
+          - -0.8934
+          - 49.3366
         frontage_m: 600
         depth_m: 200
         state: formed
@@ -11578,39 +11578,39 @@ units:
       - t: 1944-06-05T23:00
         at:
           - -0.87
-          - 49.333
+          - 49.3307
         frontage_m: 3000
         depth_m: 1000
         state: formed
         note: Three 105-mm battalions and one 150-mm (OB p. 27); batteries never located on D-Day; drawn behind Surrain–Formigny, place an estimate.
-        facing: 5
+        facing: 0
       - t: 1944-06-06T06:30
         at:
           - -0.87
-          - 49.333
+          - 49.3307
         frontage_m: 3000
         depth_m: 1000
         state: engaged
         note: Observers in WN61 and WN62 direct fire on the beach (de Wikipedia).
-        facing: 5
+        facing: 0
       - t: 1944-06-06T17:00
         at:
           - -0.87
-          - 49.333
+          - 49.3307
         frontage_m: 3000
         depth_m: 1000
         state: engaged
         note: The afternoon shelling, heaviest from Easy Green east, "probably due to the 352d Divisional Artillery" (OB pp. 101–102, 110).
-        facing: 5
+        facing: 0
       - t: 1944-06-07T00:30
         at:
           - -0.87
-          - 49.333
+          - 49.3307
         frontage_m: 3000
         depth_m: 1000
         state: engaged
         note: Still in action (OB p. 108).
-        facing: 5
+        facing: 0
   - id: omaha-de-pi-352
     side: de
     name: Pionier-Bataillon 352
@@ -12131,7 +12131,7 @@ units:
         note: 12 rounds seal an observation slot on Pointe de la Percée; 638 rounds in the day (Morison p. 147).
       - t: 1944-06-06T18:30
         at:
-          - -0.985
+          - -0.9884
           - 49.415
         frontage_m: 11
         depth_m: 110
@@ -13112,15 +13112,15 @@ units:
         note: Rushes the customs-house post (WN36) and turns on Le Hamel; the CO, the naval FOO and a battery commander are hit (Ellis p. 174).
       - t: 1944-06-06T08:00
         at:
-          - -0.5828
-          - 49.3383
+          - -0.5836
+          - 49.337
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Reserve companies land; an out-flanking attack through Asnelles; the second-in-command is killed soon after taking over (Ellis p. 175).
       - t: 1944-06-06T12:00
         at:
-          - -0.587
+          - -0.5918
           - 49.3385
         frontage_m: 400
         depth_m: 150
@@ -13128,16 +13128,16 @@ units:
         note: Working round to the rear of Le Hamel under Major Warren (WP en Gold; place an estimate).
       - t: 1944-06-06T15:00
         at:
-          - -0.5883
-          - 49.3405
+          - -0.5922
+          - 49.3395
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: An AVRE of 82nd Assault Squadron fires petards into the sanatorium (WP en Gold).
       - t: 1944-06-06T16:30
         at:
-          - -0.5883
-          - 49.3405
+          - -0.5922
+          - 49.3395
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -13262,8 +13262,8 @@ units:
         note: The 231st Brigade's reserve battalion leaves the lowering position (an estimate). The run-in by assault craft is about 5 knots (9 km/h), faster than a march.
       - t: 1944-06-06T08:15
         at:
-          - -0.585
-          - 49.3416
+          - -0.5879
+          - 49.3397
         frontage_m: 400
         depth_m: 600
         state: engaged
@@ -13293,16 +13293,16 @@ units:
         state: moving
       - t: 1944-06-06T20:00
         at:
-          - -0.6526
-          - 49.3228
+          - -0.6558
+          - 49.3237
         frontage_m: 400
         depth_m: 150
         state: formed
         note: La Rosière occupied; Tracy is full of snipers and the advance is put off to first light (Ellis p. 209).
       - t: 1944-06-07T01:00
         at:
-          - -0.6526
-          - 49.3228
+          - -0.6558
+          - 49.3237
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -13348,8 +13348,8 @@ units:
         note: La Rivière falls at about 10:00 (Harrison p. 320).
       - t: 1944-06-06T10:30
         at:
-          - -0.5189
-          - 49.3398
+          - -0.516
+          - 49.3379
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -13444,7 +13444,7 @@ units:
       - t: 1944-06-06T18:00
         at:
           - -0.5653
-          - 49.278
+          - 49.2807
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -13513,7 +13513,7 @@ units:
         state: moving
       - t: 1944-06-06T15:30
         at:
-          - -0.5394
+          - -0.5428
           - 49.286
         frontage_m: 400
         depth_m: 150
@@ -13521,7 +13521,7 @@ units:
         note: 'Creully: contact with the Royal Winnipeg Rifles "during the afternoon" (Stacey p. 114, from the 7th Brigade battle log).'
       - t: 1944-06-07T01:00
         at:
-          - -0.5394
+          - -0.5428
           - 49.286
         frontage_m: 400
         depth_m: 150
@@ -13545,16 +13545,16 @@ units:
         note: The first reserve brigade starts landing on King at about 11:00, two hours late (Ellis p. 178; Harrison p. 320).
       - t: 1944-06-06T13:00
         at:
-          - -0.5653
-          - 49.326
+          - -0.5611
+          - 49.3225
         frontage_m: 1200
         depth_m: 600
         state: formed
         note: Assembling near Meuvaines (Ellis p. 210; place an estimate).
       - t: 1944-06-06T15:30
         at:
-          - -0.5653
-          - 49.326
+          - -0.5611
+          - 49.3225
         frontage_m: 1200
         depth_m: 600
         state: moving
@@ -13610,30 +13610,30 @@ units:
       - t: 1944-06-06T13:30
         at:
           - -0.5653
-          - 49.327
+          - 49.3306
         frontage_m: 1200
         depth_m: 600
         state: moving
         note: Moving west toward its assembly area (route an estimate).
       - t: 1944-06-06T18:00
         at:
-          - -0.61
-          - 49.32
+          - -0.6119
+          - 49.3195
         frontage_m: 1200
         depth_m: 600
         state: formed
         note: Concentrated in the woods between Buhot and Ryes before 18:00 (Ellis p. 210).
       - t: 1944-06-06T18:15
         at:
-          - -0.61
-          - 49.32
+          - -0.6119
+          - 49.3195
         frontage_m: 1200
         depth_m: 600
         state: moving
       - t: 1944-06-06T20:30
         at:
-          - -0.6526
-          - 49.3228
+          - -0.651
+          - 49.3203
         frontage_m: 1200
         depth_m: 600
         state: moving
@@ -13672,8 +13672,8 @@ units:
     track:
       - t: 1944-06-06T09:50
         at:
-          - -0.582
-          - 49.3416
+          - -0.5804
+          - 49.3391
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -13681,7 +13681,7 @@ units:
       - t: 1944-06-06T11:00
         at:
           - -0.583
-          - 49.339
+          - 49.3358
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -13689,7 +13689,7 @@ units:
       - t: 1944-06-06T12:30
         at:
           - -0.583
-          - 49.339
+          - 49.3358
         frontage_m: 100
         depth_m: 500
         state: moving
@@ -13697,7 +13697,7 @@ units:
       - t: 1944-06-06T14:00
         at:
           - -0.5994
-          - 49.3301
+          - 49.3328
         frontage_m: 100
         depth_m: 500
         state: moving
@@ -13751,7 +13751,7 @@ units:
       - t: 1944-06-06T09:00
         at:
           - -0.52
-          - 49.338
+          - 49.3407
         frontage_m: 600
         depth_m: 300
         state: engaged
@@ -13759,7 +13759,7 @@ units:
       - t: 1944-06-06T15:00
         at:
           - -0.52
-          - 49.338
+          - 49.3407
         frontage_m: 600
         depth_m: 300
         state: moving
@@ -13773,8 +13773,8 @@ units:
         note: One squadron with 6 DLI south from Crépon to Villiers-le-Sec, then west toward Bayeux (Ellis p. 210).
       - t: 1944-06-06T18:00
         at:
-          - -0.56
-          - 49.279
+          - -0.5587
+          - 49.2787
         frontage_m: 600
         depth_m: 300
         state: engaged
@@ -13812,8 +13812,8 @@ units:
         note: Brought in late by their LCTs, too rough to swim; many bog down or are knocked out (Ellis p. 174; WP en Gold).
       - t: 1944-06-06T12:00
         at:
-          - -0.5828
-          - 49.3383
+          - -0.582
+          - 49.3396
         frontage_m: 600
         depth_m: 300
         state: engaged
@@ -13828,16 +13828,16 @@ units:
         note: Le Hamel falls (an estimate).
       - t: 1944-06-06T20:00
         at:
-          - -0.6225
-          - 49.3125
+          - -0.6196
+          - 49.3144
         frontage_m: 600
         depth_m: 300
         state: formed
         note: Ryes area (an estimate).
       - t: 1944-06-07T01:00
         at:
-          - -0.6225
-          - 49.3125
+          - -0.6196
+          - 49.3144
         frontage_m: 600
         depth_m: 300
         state: formed
@@ -13851,16 +13851,16 @@ units:
     track:
       - t: 1944-06-06T14:00
         at:
-          - -0.5653
-          - 49.326
+          - -0.5619
+          - 49.3282
         frontage_m: 300
         depth_m: 200
         state: formed
         note: Battle headquarters ashore "during the day" (Ellis p. 212 map); time and place an estimate, near Meuvaines.
       - t: 1944-06-07T01:00
         at:
-          - -0.5653
-          - 49.326
+          - -0.5619
+          - 49.3282
         frontage_m: 300
         depth_m: 200
         state: formed
@@ -13992,8 +13992,8 @@ units:
         state: moving
       - t: 1944-06-06T12:00
         at:
-          - -0.51
-          - 49.315
+          - -0.5095
+          - 49.3142
         frontage_m: 150
         depth_m: 60
         state: gone
@@ -14048,7 +14048,7 @@ units:
       - t: 1944-06-06T20:33
         at:
           - -0.5029
-          - 49.2755
+          - 49.2764
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -14056,7 +14056,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -0.5029
-          - 49.2755
+          - 49.2764
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -14078,7 +14078,7 @@ units:
         note: Assault waves away for Nan Green (an estimate).
       - t: 1944-06-06T08:09
         at:
-          - -0.459
+          - -0.4556
           - 49.3372
         frontage_m: 400
         depth_m: 600
@@ -14109,16 +14109,16 @@ units:
         state: moving
       - t: 1944-06-06T15:00
         at:
-          - -0.4642
-          - 49.3017
+          - -0.4626
+          - 49.3042
         frontage_m: 400
         depth_m: 150
         state: formed
         note: Concentrating at Reviers through the afternoon (Stacey p. 105).
       - t: 1944-06-06T17:00
         at:
-          - -0.4642
-          - 49.3017
+          - -0.4626
+          - 49.3042
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -14197,7 +14197,7 @@ units:
       - t: 1944-06-06T09:00
         at:
           - -0.4219
-          - 49.33
+          - 49.3268
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -14205,7 +14205,7 @@ units:
       - t: 1944-06-06T14:00
         at:
           - -0.4219
-          - 49.33
+          - 49.3268
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -14291,12 +14291,19 @@ units:
         note: The strongpoint area cleared by 11:15, though sniping goes on till evening (Stacey p. 108).
       - t: 1944-06-06T12:15
         at:
-          - -0.4087
-          - 49.3061
+          - -0.4077
+          - 49.3073
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: 'Tailleville: the enemy, well dug in, fights "long and hard" (Stacey p. 109; Ellis p. 208).'
+      - t: 1944-06-06T20:00
+        at:
+          - -0.4077
+          - 49.3073
+        frontage_m: 400
+        depth_m: 150
+        state: engaged
       - t: 1944-06-06T20:10
         at:
           - -0.4087
@@ -14330,7 +14337,7 @@ units:
         note: Lands at Bernières from about 08:30; A Company's LCAs founder on the obstacles and the men swim ashore; held at the sea wall (Stacey p. 109).
       - t: 1944-06-06T10:00
         at:
-          - -0.4219
+          - -0.4212
           - 49.3285
         frontage_m: 400
         depth_m: 150
@@ -14338,7 +14345,7 @@ units:
         note: Assembled in the wood on the south edge of Bernières (Stacey p. 109; Ellis p. 208).
       - t: 1944-06-06T13:56
         at:
-          - -0.4219
+          - -0.4212
           - 49.3285
         frontage_m: 400
         depth_m: 150
@@ -14347,7 +14354,7 @@ units:
       - t: 1944-06-06T15:00
         at:
           - -0.4339
-          - 49.29
+          - 49.2927
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -14355,7 +14362,7 @@ units:
       - t: 1944-06-06T16:10
         at:
           - -0.4339
-          - 49.29
+          - 49.2927
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -14370,16 +14377,16 @@ units:
         note: Basly (Ellis p. 208).
       - t: 1944-06-06T17:45
         at:
-          - -0.4117
-          - 49.265
+          - -0.4098
+          - 49.2663
         frontage_m: 400
         depth_m: 150
         state: formed
         note: Colomby-sur-Thaon seized (Ellis p. 208). 105 casualties (Stacey App. B).
       - t: 1944-06-07T01:00
         at:
-          - -0.4117
-          - 49.265
+          - -0.4098
+          - 49.2663
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -14401,32 +14408,32 @@ units:
         note: The 9th Brigade lands from its LCI(L)s, all on Nan White; "Beaches crowded, standing off waiting to land" (Stacey p. 110).
       - t: 1944-06-06T12:20
         at:
-          - -0.423
-          - 49.329
+          - -0.4273
+          - 49.3282
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Halted on the outskirts of Bernières in the congestion (Stacey pp. 110-111).
       - t: 1944-06-06T16:05
         at:
-          - -0.423
-          - 49.329
+          - -0.4273
+          - 49.3282
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Leads off toward Bény at 16:05 (Stacey p. 111).
       - t: 1944-06-06T16:45
         at:
-          - -0.4339
-          - 49.295
+          - -0.438
+          - 49.2959
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Assembled at Bény, under mortar fire (WP en Juno).
       - t: 1944-06-06T18:20
         at:
-          - -0.4339
-          - 49.295
+          - -0.438
+          - 49.2959
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -14449,16 +14456,16 @@ units:
         note: Resistance at Villons-les-Buissons; too late to reach Carpiquet before dark (Stacey p. 111; time an estimate).
       - t: 1944-06-06T22:30
         at:
-          - -0.4
-          - 49.245
+          - -0.3955
+          - 49.2462
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Infantry and tanks "formed a fortress" at the Anisy-Villons road on the Courseulles-Caen road (Stacey p. 111; Ellis p. 209). About 5 km from Caen.
       - t: 1944-06-07T01:00
         at:
-          - -0.4
-          - 49.245
+          - -0.3955
+          - 49.2462
         frontage_m: 100
         depth_m: 600
         state: formed
@@ -14472,15 +14479,15 @@ units:
     track:
       - t: 1944-06-06T11:50
         at:
-          - -0.423
-          - 49.3354
+          - -0.4249
+          - 49.3335
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Lands on Nan White behind the North Novas (Stacey p. 110; time an estimate).
       - t: 1944-06-06T12:30
         at:
-          - -0.425
+          - -0.4298
           - 49.3285
         frontage_m: 100
         depth_m: 600
@@ -14488,7 +14495,7 @@ units:
         note: Waiting on the outskirts of Bernières (Stacey p. 111).
       - t: 1944-06-06T16:30
         at:
-          - -0.425
+          - -0.4298
           - 49.3285
         frontage_m: 100
         depth_m: 600
@@ -14519,24 +14526,24 @@ units:
     track:
       - t: 1944-06-06T12:00
         at:
-          - -0.421
-          - 49.3354
+          - -0.42
+          - 49.336
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Lands on Nan White (Stacey p. 110; time an estimate).
       - t: 1944-06-06T12:40
         at:
-          - -0.42
-          - 49.328
+          - -0.4168
+          - 49.3289
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Waiting on the outskirts of Bernières (Stacey p. 111).
       - t: 1944-06-06T16:40
         at:
-          - -0.42
-          - 49.328
+          - -0.4168
+          - 49.3289
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -14590,8 +14597,8 @@ units:
         note: Off the beach by the Mike Red causeway (Ellis p. 182; Stacey p. 106).
       - t: 1944-06-06T13:00
         at:
-          - -0.508
-          - 49.3136
+          - -0.5035
+          - 49.3142
         frontage_m: 600
         depth_m: 300
         state: engaged
@@ -14717,7 +14724,7 @@ units:
       - t: 1944-06-06T12:00
         at:
           - -0.4219
-          - 49.327
+          - 49.3247
         frontage_m: 600
         depth_m: 300
         state: moving
@@ -14764,47 +14771,47 @@ units:
       - t: 1944-06-06T12:00
         at:
           - -0.424
-          - 49.3354
+          - 49.3363
         frontage_m: 600
         depth_m: 300
         state: moving
         note: Lands at Bernières with the 9th Brigade (Ellis p. 183; time an estimate).
       - t: 1944-06-06T12:40
         at:
-          - -0.425
-          - 49.33
+          - -0.4284
+          - 49.3331
         frontage_m: 600
         depth_m: 300
         state: formed
         note: De-waterproofing near Bernières (an estimate).
       - t: 1944-06-06T16:05
         at:
-          - -0.425
-          - 49.33
+          - -0.4284
+          - 49.3331
         frontage_m: 600
         depth_m: 300
         state: moving
         note: With the North Novas toward Bény (Stacey p. 111).
       - t: 1944-06-06T16:45
         at:
-          - -0.432
-          - 49.296
+          - -0.4252
+          - 49.2938
         frontage_m: 600
         depth_m: 300
         state: formed
         note: Bény (WP en Juno).
       - t: 1944-06-06T18:20
         at:
-          - -0.432
-          - 49.296
+          - -0.4252
+          - 49.2938
         frontage_m: 600
         depth_m: 300
         state: moving
         note: Advanced guard with the North Novas aboard (Stacey p. 111).
       - t: 1944-06-06T21:23
         at:
-          - -0.411
-          - 49.243
+          - -0.4142
+          - 49.2421
         frontage_m: 600
         depth_m: 300
         state: engaged
@@ -14844,7 +14851,7 @@ units:
       - t: 1944-06-06T10:30
         at:
           - -0.388
-          - 49.33
+          - 49.3304
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -15316,16 +15323,16 @@ units:
         facing: 0
       - t: 1944-06-06T07:30
         at:
-          - -1
-          - 49.2
+          - -1.0032
+          - 49.1991
         frontage_m: 100
         depth_m: 1500
         state: formed
         note: Nearly five miles west of the Forêt de Cerisy; the landings there prove a false report (Harrison p. 320; place an estimate).
       - t: 1944-06-06T08:30
         at:
-          - -1
-          - 49.2
+          - -1.0032
+          - 49.1991
         frontage_m: 100
         depth_m: 1500
         state: moving
@@ -15372,8 +15379,8 @@ units:
     track:
       - t: 1944-06-05T23:00
         at:
-          - -0.665
-          - 49.255
+          - -0.6688
+          - 49.254
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -15381,8 +15388,8 @@ units:
         facing: 0
       - t: 1944-06-06T03:00
         at:
-          - -0.665
-          - 49.255
+          - -0.6688
+          - 49.254
         frontage_m: 100
         depth_m: 1500
         state: moving
@@ -15390,16 +15397,16 @@ units:
         facing: 0
       - t: 1944-06-06T07:30
         at:
-          - -1
-          - 49.195
+          - -0.9955
+          - 49.1938
         frontage_m: 100
         depth_m: 1500
         state: formed
         note: West of the Forêt de Cerisy (an estimate).
       - t: 1944-06-06T08:30
         at:
-          - -1
-          - 49.195
+          - -0.9955
+          - 49.1938
         frontage_m: 100
         depth_m: 1500
         state: moving
@@ -15447,7 +15454,7 @@ units:
       - t: 1944-06-05T23:00
         at:
           - -0.67
-          - 49.26
+          - 49.2632
         frontage_m: 200
         depth_m: 100
         state: formed
@@ -15456,7 +15463,7 @@ units:
       - t: 1944-06-06T03:00
         at:
           - -0.67
-          - 49.26
+          - 49.2632
         frontage_m: 200
         depth_m: 100
         state: moving
@@ -15464,16 +15471,16 @@ units:
         facing: 0
       - t: 1944-06-06T07:30
         at:
-          - -0.995
-          - 49.2
+          - -0.9936
+          - 49.2026
         frontage_m: 200
         depth_m: 100
         state: formed
         note: West of the Forêt de Cerisy (an estimate).
       - t: 1944-06-06T08:30
         at:
-          - -0.995
-          - 49.2
+          - -0.9936
+          - 49.2026
         frontage_m: 200
         depth_m: 100
         state: moving
@@ -15560,31 +15567,31 @@ units:
         note: Both bridges taken intact "within 15 mins of landing"; the charges were never laid (OBLI WD Appx A; Div HQ WD).
       - t: 1944-06-06T01:20
         at:
-          - -0.2752
-          - 49.2428
+          - -0.2733
+          - 49.2433
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: Tanks come at the bridge from the west; a PIAT knocks out the first (OBLI WD Appx A).
       - t: 1944-06-06T02:00
         at:
-          - -0.2752
-          - 49.2428
+          - -0.2733
+          - 49.2433
         frontage_m: 150
         depth_m: 60
         state: moving
       - t: 1944-06-06T02:10
         at:
-          - -0.2705
-          - 49.2412
+          - -0.269
+          - 49.2402
         frontage_m: 150
         depth_m: 60
         state: formed
         note: Under Pine-Coffin's command, pulled back to hold the river bridge and the ground between the bridges (Pine-Coffin report).
       - t: 1944-06-07T01:00
         at:
-          - -0.2705
-          - 49.2412
+          - -0.269
+          - 49.2402
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -15703,7 +15710,7 @@ units:
       - t: 1944-06-06T01:10
         at:
           - -0.2572
-          - 49.2395
+          - 49.2418
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -15711,7 +15718,7 @@ units:
       - t: 1944-06-06T01:30
         at:
           - -0.2572
-          - 49.2395
+          - 49.2418
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -15726,8 +15733,8 @@ units:
         note: Crosses the canal bridge (Pine-Coffin report).
       - t: 1944-06-06T02:10
         at:
-          - -0.2752
-          - 49.2423
+          - -0.2768
+          - 49.2398
         facing: 270
         frontage_m: 400
         depth_m: 150
@@ -15736,8 +15743,8 @@ units:
         note: Bn HQ by the small wood 097748; B Coy in Le Port, A Coy to the south end of Bénouville (Pine-Coffin report).
       - t: 1944-06-06T11:00
         at:
-          - -0.2752
-          - 49.2423
+          - -0.2768
+          - 49.2398
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -15746,8 +15753,8 @@ units:
         facing: 270
       - t: 1944-06-06T13:25
         at:
-          - -0.2752
-          - 49.2423
+          - -0.2768
+          - 49.2398
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -15755,8 +15762,8 @@ units:
         facing: 270
       - t: 1944-06-06T21:15
         at:
-          - -0.2752
-          - 49.2423
+          - -0.2768
+          - 49.2398
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -15764,8 +15771,8 @@ units:
         facing: 270
       - t: 1944-06-07T00:15
         at:
-          - -0.2752
-          - 49.2423
+          - -0.2768
+          - 49.2398
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -15841,7 +15848,7 @@ units:
       - t: 1944-06-06T00:50
         at:
           - -0.2539
-          - 49.2376
+          - 49.2362
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -15849,14 +15856,14 @@ units:
       - t: 1944-06-06T03:30
         at:
           - -0.2539
-          - 49.2376
+          - 49.2362
         frontage_m: 400
         depth_m: 150
         state: moving
       - t: 1944-06-06T04:00
         at:
-          - -0.2652
-          - 49.2302
+          - -0.2647
+          - 49.2294
         facing: 200
         frontage_m: 400
         depth_m: 150
@@ -15864,16 +15871,16 @@ units:
         note: Occupies Le Bas de Ranville with about two companies; prisoners of the 736th (5 Para Bde WD).
       - t: 1944-06-06T11:45
         at:
-          - -0.2652
-          - 49.2302
+          - -0.2647
+          - 49.2294
         frontage_m: 400
         depth_m: 150
         state: moving
         facing: 200
       - t: 1944-06-06T12:00
         at:
-          - -0.2665
-          - 49.228
+          - -0.2646
+          - 49.2267
         facing: 200
         frontage_m: 400
         depth_m: 150
@@ -15881,8 +15888,8 @@ units:
         note: "High ground south of Le Bas de Ranville: attacked by the 125th Panzergrenadiers with SP guns; Capt Sim's party holds a hedgerow (12 Para WD; 5 Para Bde WD)."
       - t: 1944-06-06T21:00
         at:
-          - -0.2665
-          - 49.228
+          - -0.2646
+          - 49.2267
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -15890,8 +15897,8 @@ units:
         facing: 200
       - t: 1944-06-07T01:00
         at:
-          - -0.2665
-          - 49.228
+          - -0.2646
+          - 49.2267
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -15906,16 +15913,16 @@ units:
     track:
       - t: 1944-06-06T00:50
         at:
-          - -0.2539
-          - 49.2376
+          - -0.2516
+          - 49.2403
         frontage_m: 400
         depth_m: 150
         state: formed
         note: Drops on DZ N; rallies on the hunting horn (13 Para WD).
       - t: 1944-06-06T02:30
         at:
-          - -0.2539
-          - 49.2376
+          - -0.2516
+          - 49.2403
         frontage_m: 400
         depth_m: 150
         state: moving
@@ -16011,7 +16018,7 @@ units:
       - t: 1944-06-06T03:30
         at:
           - -0.2539
-          - 49.2376
+          - 49.2385
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -16019,14 +16026,14 @@ units:
       - t: 1944-06-06T04:00
         at:
           - -0.2539
-          - 49.2376
+          - 49.2385
         frontage_m: 150
         depth_m: 60
         state: moving
       - t: 1944-06-06T04:30
         at:
-          - -0.256
-          - 49.2275
+          - -0.257
+          - 49.2269
         facing: 170
         frontage_m: 150
         depth_m: 60
@@ -16034,8 +16041,8 @@ units:
         note: Guns in position round Ranville; at 10:33 they knock out three SP guns on 13 Para's front (13 Para WD). Position an estimate.
       - t: 1944-06-07T01:00
         at:
-          - -0.256
-          - 49.2275
+          - -0.257
+          - 49.2269
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -16167,24 +16174,24 @@ units:
         note: Sets off for Le Plein; Allied bombs fall either side of the column without loss (9 Para WD; Appx C).
       - t: 1944-06-06T09:00
         at:
-          - -0.2284
-          - 49.2513
+          - -0.2266
+          - 49.2517
         frontage_m: 100
         depth_m: 600
         state: engaged
         note: Fired on at the road junction 133757 at Hauger, held by "200 Russians" (Appx C).
       - t: 1944-06-06T09:30
         at:
-          - -0.2346
-          - 49.248
+          - -0.2335
+          - 49.2463
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Holds the Château d'Amfreville at Le Plein; Lt Halliburton killed (9 Para WD).
       - t: 1944-06-07T01:00
         at:
-          - -0.2346
-          - 49.248
+          - -0.2335
+          - 49.2463
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -16198,7 +16205,7 @@ units:
     track:
       - t: 1944-06-06T01:00
         at:
-          - -0.1764
+          - -0.1805
           - 49.2497
         frontage_m: 400
         depth_m: 150
@@ -16206,7 +16213,7 @@ units:
         note: Drops round DZ V, widely scattered (1 Cdn Para narrative).
       - t: 1944-06-06T06:00
         at:
-          - -0.1764
+          - -0.1805
           - 49.2497
         frontage_m: 100
         depth_m: 600
@@ -16214,8 +16221,8 @@ units:
         note: Bn HQ and stragglers of several units set off for Le Mesnil (1 Cdn Para narrative). Time an estimate.
       - t: 1944-06-06T11:00
         at:
-          - -0.2245
-          - 49.2243
+          - -0.2219
+          - 49.2236
         facing: 120
         frontage_m: 400
         depth_m: 150
@@ -16223,8 +16230,8 @@ units:
         note: At the Le Mesnil crossroads and brickworks after clearing snipers in the orchards (1 Cdn Para narrative).
       - t: 1944-06-07T01:00
         at:
-          - -0.2245
-          - 49.2243
+          - -0.2219
+          - 49.2236
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -16286,16 +16293,16 @@ units:
     track:
       - t: 1944-06-06T00:30
         at:
-          - -0.1764
-          - 49.2497
+          - -0.1745
+          - 49.2484
         frontage_m: 150
         depth_m: 60
         state: formed
         note: Drops on DZ V half an hour ahead of the battalion, scattered (1 Cdn Para narrative).
       - t: 1944-06-06T01:45
         at:
-          - -0.1764
-          - 49.2497
+          - -0.1745
+          - 49.2484
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -16469,16 +16476,16 @@ units:
         state: moving
       - t: 1944-06-06T11:00
         at:
-          - -0.2158
-          - 49.1964
+          - -0.2132
+          - 49.1971
         frontage_m: 150
         depth_m: 60
         state: formed
         note: Back with the 8th Para Battalion (8 Para WD 10:00-12:00).
       - t: 1944-06-07T01:00
         at:
-          - -0.2158
-          - 49.1964
+          - -0.2132
+          - 49.1971
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -16530,7 +16537,7 @@ units:
     track:
       - t: 1944-06-06T21:00
         at:
-          - -0.2513
+          - -0.2547
           - 49.2434
         frontage_m: 400
         depth_m: 150
@@ -16538,14 +16545,14 @@ units:
         note: First glider touches down on LZ N, "6 mins before time"; one glider burns (1 RUR WD).
       - t: 1944-06-06T21:45
         at:
-          - -0.2513
+          - -0.2547
           - 49.2434
         frontage_m: 100
         depth_m: 600
         state: moving
       - t: 1944-06-06T22:30
         at:
-          - -0.2683
+          - -0.2717
           - 49.2288
         frontage_m: 400
         depth_m: 150
@@ -16553,7 +16560,7 @@ units:
         note: Bn HQ at the farm 105734, Le Bas de Ranville; complete less one rifleman (1 RUR WD).
       - t: 1944-06-07T01:00
         at:
-          - -0.2683
+          - -0.2717
           - 49.2288
         frontage_m: 400
         depth_m: 150
@@ -16616,7 +16623,7 @@ units:
       - t: 1944-06-06T21:00
         at:
           - -0.2513
-          - 49.2434
+          - 49.2443
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -16624,14 +16631,14 @@ units:
       - t: 1944-06-06T21:45
         at:
           - -0.2513
-          - 49.2434
+          - 49.2443
         frontage_m: 150
         depth_m: 60
         state: moving
       - t: 1944-06-06T22:30
         at:
           - -0.2652
-          - 49.2302
+          - 49.2316
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -16639,7 +16646,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -0.2652
-          - 49.2302
+          - 49.2316
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -16653,7 +16660,7 @@ units:
     track:
       - t: 1944-06-06T05:50
         at:
-          - -0.3
+          - -0.3055
           - 49.41
         frontage_m: 400
         depth_m: 600
@@ -16661,8 +16668,8 @@ units:
         note: Assault craft leave the lowering position (BS 39 p. 89). Place and time an estimate.
       - t: 1944-06-06T07:30
         at:
-          - -0.308
-          - 49.3003
+          - -0.3108
+          - 49.3012
         facing: 180
         frontage_m: 400
         depth_m: 150
@@ -16678,7 +16685,7 @@ units:
         note: Clearing the houses behind the beach (Ellis p. 186). Place an estimate.
       - t: 1944-06-06T09:00
         at:
-          - -0.3144
+          - -0.3226
           - 49.287
         frontage_m: 400
         depth_m: 150
@@ -16686,7 +16693,7 @@ units:
         note: Hermanville taken; losses 5 officers killed, 6 wounded, 96 men killed or wounded, the CO among the dead (Ellis p. 186).
       - t: 1944-06-07T01:00
         at:
-          - -0.3144
+          - -0.3226
           - 49.287
         frontage_m: 400
         depth_m: 150
@@ -16702,7 +16709,7 @@ units:
     track:
       - t: 1944-06-06T05:50
         at:
-          - -0.3
+          - -0.2945
           - 49.41
         frontage_m: 400
         depth_m: 600
@@ -16710,8 +16717,8 @@ units:
         note: Assault craft leave the lowering position (BS 39 p. 89). Place and time an estimate.
       - t: 1944-06-06T07:30
         at:
-          - -0.299
-          - 49.2977
+          - -0.294
+          - 49.2957
         facing: 180
         frontage_m: 400
         depth_m: 150
@@ -16719,16 +16726,16 @@ units:
         note: Lands on Queen Red under heavy fire; HQ and the follow-up companies opposite Cod (BS 39 p. 104; KJ p. 100).
       - t: 1944-06-06T10:15
         at:
-          - -0.301
-          - 49.2965
+          - -0.2976
+          - 49.2943
         frontage_m: 400
         depth_m: 150
         state: engaged
         note: Cod taken after nearly three hours; losses as heavy as the S Lancs' (Ellis p. 186).
       - t: 1944-06-06T10:45
         at:
-          - -0.301
-          - 49.2965
+          - -0.2976
+          - 49.2943
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -16783,8 +16790,8 @@ units:
     track:
       - t: 1944-06-06T06:30
         at:
-          - -0.3
-          - 49.41
+          - -0.3029
+          - 49.4119
         frontage_m: 400
         depth_m: 600
         state: moving
@@ -16792,15 +16799,15 @@ units:
       - t: 1944-06-06T08:30
         at:
           - -0.3025
-          - 49.2982
+          - 49.295
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Lands at La Brèche, "a troublous experience" (Ellis p. 187; time an estimate).
       - t: 1944-06-06T10:00
         at:
-          - -0.2975
-          - 49.2759
+          - -0.2964
+          - 49.2742
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -16863,7 +16870,7 @@ units:
       - t: 1944-06-06T22:00
         at:
           - -0.3097
-          - 49.2635
+          - 49.2658
         facing: 190
         frontage_m: 400
         depth_m: 150
@@ -16872,7 +16879,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -0.3097
-          - 49.2635
+          - 49.2658
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -16913,7 +16920,7 @@ units:
         facing: 180
       - t: 1944-06-06T09:30
         at:
-          - -0.3144
+          - -0.3185
           - 49.285
         frontage_m: 400
         depth_m: 300
@@ -16921,7 +16928,7 @@ units:
         note: A Squadron in the orchards at the south edge of Hermanville; C Squadron with the Suffolks (13/18 H account; KJ).
       - t: 1944-06-06T19:30
         at:
-          - -0.3144
+          - -0.3185
           - 49.285
         frontage_m: 400
         depth_m: 300
@@ -16930,7 +16937,7 @@ units:
       - t: 1944-06-06T20:30
         at:
           - -0.315
-          - 49.27
+          - 49.2723
         frontage_m: 400
         depth_m: 300
         state: formed
@@ -16938,7 +16945,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -0.315
-          - 49.27
+          - 49.2723
         frontage_m: 400
         depth_m: 300
         state: formed
@@ -16961,7 +16968,7 @@ units:
       - t: 1944-06-06T07:26
         at:
           - -0.301
-          - 49.2985
+          - 49.3012
         frontage_m: 600
         depth_m: 300
         state: engaged
@@ -16969,7 +16976,7 @@ units:
       - t: 1944-06-06T09:06
         at:
           - -0.301
-          - 49.2985
+          - 49.3012
         frontage_m: 600
         depth_m: 300
         state: formed
@@ -16977,7 +16984,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -0.301
-          - 49.2985
+          - 49.3012
         frontage_m: 600
         depth_m: 300
         state: formed
@@ -16991,7 +16998,7 @@ units:
     track:
       - t: 1944-06-06T07:00
         at:
-          - -0.3
+          - -0.3048
           - 49.41
         frontage_m: 400
         depth_m: 600
@@ -17000,7 +17007,7 @@ units:
       - t: 1944-06-06T08:45
         at:
           - -0.306
-          - 49.2994
+          - 49.3008
         frontage_m: 100
         depth_m: 600
         state: engaged
@@ -17008,7 +17015,7 @@ units:
       - t: 1944-06-06T09:40
         at:
           - -0.306
-          - 49.2994
+          - 49.3008
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -17055,23 +17062,23 @@ units:
     track:
       - t: 1944-06-06T06:30
         at:
-          - -0.3
-          - 49.41
+          - -0.2974
+          - 49.4107
         frontage_m: 400
         depth_m: 600
         state: moving
         note: In LCAs from HMS Princess Astrid and SS Maid of Orleans (4 Cdo WD). Place and time an estimate.
       - t: 1944-06-06T08:20
         at:
-          - -0.301
-          - 49.298
+          - -0.2966
+          - 49.2992
         frontage_m: 100
         depth_m: 600
         state: engaged
         note: First wave touches down at La Brèche; 40 casualties on landing, the CO wounded (4 Cdo WD). BS 39 has 07:50.
       - t: 1944-06-06T09:00
         at:
-          - -0.295
+          - -0.2909
           - 49.296
         frontage_m: 100
         depth_m: 600
@@ -17103,24 +17110,24 @@ units:
         note: Back to its rucksacks, then a 9-mile march to the bridges (4 Cdo WD).
       - t: 1944-06-06T15:30
         at:
-          - -0.2875
-          - 49.2631
+          - -0.2856
+          - 49.2636
         frontage_m: 100
         depth_m: 600
         state: moving
         note: St-Aubin-d'Arquenay (route an estimate).
       - t: 1944-06-06T16:30
         at:
-          - -0.2741
-          - 49.2424
+          - -0.2703
+          - 49.2434
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Crosses the bridges; Lt Mercer Wilson killed there (4 Cdo WD; time an estimate).
       - t: 1944-06-06T20:00
         at:
-          - -0.2438
-          - 49.2492
+          - -0.2409
+          - 49.2511
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -17151,24 +17158,24 @@ units:
     track:
       - t: 1944-06-06T06:30
         at:
-          - -0.3
-          - 49.41
+          - -0.3038
+          - 49.409
         frontage_m: 150
         depth_m: 60
         state: moving
         note: With No. 4 Commando (4 Cdo WD; KJ p. 78). Place and time an estimate.
       - t: 1944-06-06T08:20
         at:
-          - -0.301
-          - 49.298
+          - -0.3042
+          - 49.2971
         frontage_m: 150
         depth_m: 60
         state: engaged
         note: Lands with No. 4 Commando at La Brèche (4 Cdo WD).
       - t: 1944-06-06T09:00
         at:
-          - -0.295
-          - 49.296
+          - -0.2965
+          - 49.297
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -17176,7 +17183,7 @@ units:
       - t: 1944-06-06T10:45
         at:
           - -0.2623
-          - 49.2906
+          - 49.2915
         frontage_m: 150
         depth_m: 60
         state: engaged
@@ -17315,16 +17322,16 @@ units:
         state: moving
       - t: 1944-06-06T18:15
         at:
-          - -0.2487
-          - 49.2487
+          - -0.2458
+          - 49.2468
         frontage_m: 150
         depth_m: 60
         state: formed
         note: HQ at Écarde (1 SS Bde WD; time an estimate).
       - t: 1944-06-07T01:00
         at:
-          - -0.2487
-          - 49.2487
+          - -0.2458
+          - 49.2468
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -17338,38 +17345,38 @@ units:
     track:
       - t: 1944-06-06T07:00
         at:
-          - -0.3
-          - 49.41
+          - -0.2955
+          - 49.4112
         frontage_m: 400
         depth_m: 600
         state: moving
         note: From the lowering position. Place and time an estimate.
       - t: 1944-06-06T08:40
         at:
-          - -0.301
-          - 49.298
+          - -0.2994
+          - 49.2955
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Lands on Queen Red and takes the lead inland (1 SS Bde WD; 6 Cdo WD).
       - t: 1944-06-06T10:00
         at:
-          - -0.2975
-          - 49.28
+          - -0.293
+          - 49.2812
         frontage_m: 100
         depth_m: 600
         state: engaged
         note: Held up by a position just north of Colleville, cleared by 11:10 (3 Cdo WD).
       - t: 1944-06-06T11:10
         at:
-          - -0.2975
-          - 49.28
+          - -0.293
+          - 49.2812
         frontage_m: 100
         depth_m: 600
         state: moving
       - t: 1944-06-06T13:25
         at:
-          - -0.2755
+          - -0.2734
           - 49.244
         frontage_m: 100
         depth_m: 600
@@ -17377,8 +17384,8 @@ units:
         note: Works round Le Port into 7 Para's HQ (7 Para WD; Pine-Coffin report).
       - t: 1944-06-06T14:00
         at:
-          - -0.2741
-          - 49.2424
+          - -0.2711
+          - 49.2446
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -17408,23 +17415,23 @@ units:
     track:
       - t: 1944-06-06T07:30
         at:
-          - -0.3
-          - 49.41
+          - -0.3047
+          - 49.4092
         frontage_m: 400
         depth_m: 600
         state: moving
         note: From the lowering position. Place and time an estimate.
       - t: 1944-06-06T09:10
         at:
-          - -0.301
-          - 49.298
+          - -0.3042
+          - 49.2971
         frontage_m: 100
         depth_m: 600
         state: moving
         note: Lands at La Brèche (45 Cdo WD).
       - t: 1944-06-06T12:00
         at:
-          - -0.2975
+          - -0.3003
           - 49.2759
         frontage_m: 100
         depth_m: 600
@@ -17471,7 +17478,7 @@ units:
     track:
       - t: 1944-06-06T07:30
         at:
-          - -0.3
+          - -0.2952
           - 49.41
         frontage_m: 400
         depth_m: 600
@@ -17487,16 +17494,16 @@ units:
         note: Touches down under shellfire; LCI(S) 289 and 290 hit (3 Cdo WD).
       - t: 1944-06-06T10:00
         at:
-          - -0.2975
-          - 49.28
+          - -0.2956
+          - 49.2805
         frontage_m: 100
         depth_m: 600
         state: formed
         note: Brigade forming-up point, mortared (3 Cdo WD).
       - t: 1944-06-06T11:15
         at:
-          - -0.2975
-          - 49.28
+          - -0.2956
+          - 49.2805
         frontage_m: 100
         depth_m: 600
         state: moving
@@ -17518,16 +17525,16 @@ units:
         note: Across the bridges, diverted to defend Le Bas de Ranville under Poett (3 Cdo WD).
       - t: 1944-06-06T16:00
         at:
-          - -0.2652
-          - 49.2302
+          - -0.2639
+          - 49.2299
         frontage_m: 400
         depth_m: 150
         state: formed
         note: Defensive positions at Le Bas de Ranville; 4 enemy tanks reported at 17:15 (3 Cdo WD).
       - t: 1944-06-07T01:00
         at:
-          - -0.2652
-          - 49.2302
+          - -0.2639
+          - 49.2299
         frontage_m: 400
         depth_m: 150
         state: formed
@@ -17677,8 +17684,8 @@ units:
     track:
       - t: 1944-06-06T11:00
         at:
-          - -0.305
-          - 49.2985
+          - -0.3076
+          - 49.2992
         frontage_m: 150
         depth_m: 60
         state: moving
@@ -17693,8 +17700,8 @@ units:
         note: Catches up the KSLI south of Hermanville (Ellis p. 202).
       - t: 1944-06-06T16:15
         at:
-          - -0.33
-          - 49.2335
+          - -0.3289
+          - 49.2352
         facing: 200
         frontage_m: 150
         depth_m: 60
@@ -17702,8 +17709,8 @@ units:
         note: "West of Biéville when about forty German tanks attack: two knocked out, then four more in the pursuit (Ellis p. 204; KJ p. 151)."
       - t: 1944-06-07T01:00
         at:
-          - -0.33
-          - 49.2335
+          - -0.3289
+          - 49.2352
         frontage_m: 150
         depth_m: 60
         state: formed
@@ -17814,8 +17821,8 @@ units:
         note: Attacks Le Port just as the gliders come in (Ellis p. 204).
       - t: 1944-06-06T23:30
         at:
-          - -0.282
-          - 49.2366
+          - -0.2858
+          - 49.2376
         frontage_m: 400
         depth_m: 150
         state: engaged
@@ -17846,24 +17853,24 @@ units:
         note: Its last groups held offshore for about three hours (BS 39 p. 104). Place an estimate.
       - t: 1944-06-06T16:00
         at:
-          - -0.305
-          - 49.2988
+          - -0.3037
+          - 49.2991
         frontage_m: 1200
         depth_m: 600
         state: moving
         note: Lands on Queen (BS 39 p. 104).
       - t: 1944-06-06T17:00
         at:
-          - -0.3144
-          - 49.287
+          - -0.311
+          - 49.2892
         frontage_m: 1200
         depth_m: 600
         state: formed
         note: Assembling by Hermanville; a mortar bomb on Bde HQ severely wounds Brig Cunningham (Ellis p. 206).
       - t: 1944-06-06T19:00
         at:
-          - -0.3144
-          - 49.287
+          - -0.311
+          - 49.2892
         frontage_m: 1200
         depth_m: 600
         state: moving
@@ -17871,7 +17878,7 @@ units:
       - t: 1944-06-06T21:00
         at:
           - -0.315
-          - 49.262
+          - 49.257
         frontage_m: 1200
         depth_m: 600
         state: formed
@@ -17879,7 +17886,7 @@ units:
       - t: 1944-06-07T01:00
         at:
           - -0.315
-          - 49.262
+          - 49.257
         frontage_m: 1200
         depth_m: 600
         state: formed
@@ -18154,7 +18161,7 @@ units:
         note: Capt Bush leads the 8th Brigade's assault group in (BS 39 pp. 102-103). Place an estimate.
       - t: 1944-06-06T07:15
         at:
-          - -0.3
+          - -0.2959
           - 49.33
         frontage_m: 11
         depth_m: 85
@@ -18162,7 +18169,7 @@ units:
         note: Off Queen beaches (an estimate).
       - t: 1944-06-07T01:00
         at:
-          - -0.3
+          - -0.2959
           - 49.33
         frontage_m: 11
         depth_m: 85
@@ -18805,6 +18812,10 @@ people:
     side: us
     track:
       - t: 1944-06-06T12:00
+        at:
+          - -1.19
+          - 49.412
+      - t: 1944-06-06T12:30
         with: utah-4-div-hq
       - t: 1944-06-07T01:00
         with: utah-4-div-hq
@@ -18822,6 +18833,10 @@ people:
     track:
       - t: 1944-06-06T06:30
         with: utah-2-8
+      - t: 1944-06-06T06:50
+        at:
+          - -1.18
+          - 49.415
       - t: 1944-06-06T07:00
         at:
           - -1.18
@@ -19128,10 +19143,10 @@ people:
     events:
       - t: 1944-06-06T11:30
         kind: command
-        text: Orders Lindquist to organise the groups at la Fière and take the bridge (Cross-Channel Attack p. 291).
+        text: "Orders Lindquist to organise the groups at la Fière and take the bridge (Cross-Channel Attack p. 291). Placed at his command post: the notes do not say where he gave it."
         at:
-          - -1.356
-          - 49.403
+          - -1.33
+          - 49.409
   - id: gavin
     name: Brig. Gen. James M. Gavin
     role: Assistant commander, 82nd Airborne (parachute echelon)
@@ -19175,6 +19190,18 @@ people:
     track:
       - t: 1944-06-06T01:55
         with: utah-3-505
+      - t: 1944-06-06T09:55
+        with: utah-3-505
+      - t: 1944-06-06T10:00
+        at:
+          - -1.3166
+          - 49.4086
+      - t: 1944-06-06T10:05
+        at:
+          - -1.3166
+          - 49.4086
+      - t: 1944-06-06T10:15
+        with: utah-3-505
       - t: 1944-06-07T01:00
         with: utah-3-505
     events:
@@ -19205,7 +19232,7 @@ people:
         text: Breaks his ankle on landing ("a broken leg" in Utah Beach to Cherbourg p. 33); commands from a cart.
         at:
           - -1.338
-          - 49.418
+          - 49.4194
   - id: turnbull
     name: 1st Lt. Turner B. Turnbull
     role: 3rd Platoon, Company D, 505th Parachute Infantry
@@ -19400,8 +19427,8 @@ people:
         kind: arrives
         text: Lands on Easy Red and joins Wyman at the E-1 command post (OB p. 101).
         at:
-          - -0.864
-          - 49.3655
+          - -0.8629
+          - 49.3672
   - id: omaha-wyman
     name: Brig. Gen. Willard G. Wyman
     role: Assistant commander, 1st Infantry Division
@@ -19414,8 +19441,8 @@ people:
         kind: command
         text: Turns each battalion of the 18th Infantry onto the 16th's missions as it lands (OB pp. 85, 100).
         at:
-          - -0.864
-          - 49.3655
+          - -0.8629
+          - 49.3672
   - id: omaha-gerhardt
     name: Maj. Gen. Charles H. Gerhardt
     role: Commander, 29th Infantry Division
@@ -19674,6 +19701,14 @@ people:
       - t: 1944-06-06T04:30
         with: omaha-def-2-rgr
       - t: 1944-06-06T07:50
+        with: omaha-hwy-2-rgr
+      - t: 1944-06-06T08:45
+        with: omaha-hwy-2-rgr
+      - t: 1944-06-06T09:00
+        at:
+          - -0.991
+          - 49.388
+      - t: 1944-06-06T09:15
         with: omaha-hwy-2-rgr
     events:
       - t: 1944-06-06T07:10
@@ -20013,6 +20048,22 @@ people:
         at:
           - -0.423
           - 49.33
+      - t: 1944-06-06T14:25
+        at:
+          - -0.423
+          - 49.33
+      - t: 1944-06-06T14:35
+        at:
+          - -0.4219
+          - 49.331
+      - t: 1944-06-06T14:55
+        at:
+          - -0.4219
+          - 49.331
+      - t: 1944-06-06T15:05
+        at:
+          - -0.423
+          - 49.33
       - t: 1944-06-06T16:05
         at:
           - -0.423
@@ -20038,6 +20089,14 @@ people:
     side: gb
     track:
       - t: 1944-06-06T06:05
+        with: gj-6-gh
+      - t: 1944-06-06T14:00
+        with: gj-6-gh
+      - t: 1944-06-06T14:10
+        at:
+          - -0.5506
+          - 49.3164
+      - t: 1944-06-06T14:30
         with: gj-6-gh
     events:
       - t: 1944-06-06T08:41
@@ -20072,7 +20131,7 @@ people:
         text: Rejoins on the Meuvaines-Le Carrefour road (WP en Gold).
         at:
           - -0.5994
-          - 49.3301
+          - 49.3328
   - id: moulton
     name: Lieutenant-Colonel James Moulton
     role: Commanding officer, No. 48 (RM) Commando
@@ -20176,6 +20235,10 @@ people:
         at:
           - -0.268
           - 49.2265
+      - t: 1944-06-06T13:10
+        at:
+          - -0.268
+          - 49.2265
       - t: 1944-06-06T13:30
         with: sw-5-para-bde-hq
     events:
@@ -20257,6 +20320,14 @@ people:
     track:
       - t: 1944-06-06T00:16
         with: sw-obli-d-canal
+      - t: 1944-06-06T00:20
+        at:
+          - -0.2745
+          - 49.2424
+      - t: 1944-06-06T02:20
+        at:
+          - -0.275
+          - 49.2424
     events:
       - t: 1944-06-06T00:20
         kind: wounded
@@ -20359,14 +20430,14 @@ people:
         kind: arrives
         text: Lands at La Brèche with No. 4 Commando (4 Cdo WD).
         at:
-          - -0.301
-          - 49.298
+          - -0.3042
+          - 49.2971
       - t: 1944-06-06T09:30
         kind: wounded
-        text: Hit by shell splinters in the leg; refuses evacuation for two days (en Wikipedia; time an estimate).
+        text: Hit by shell splinters in the leg; refuses evacuation for two days (en Wikipedia; time an estimate, placed on his way to the casino).
         at:
-          - -0.29
-          - 49.295
+          - -0.2867
+          - 49.2954
       - t: 1944-06-06T10:45
         kind: action
         text: His troops overrun the casino strongpoint (4 Cdo WD).

@@ -2,7 +2,7 @@
 // @@EXCLUDES@@ filled in from geometry.mjs (the sea, woods, water, roads, towns:
 // research/notes/topography.md)
 // Needs downloads/ (fetch.sh).
-//   node research/assemble.mjs && node research/check.mjs
+//   node research/assemble.mjs && npm run tracks
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';

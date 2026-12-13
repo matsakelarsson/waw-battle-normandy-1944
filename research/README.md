@@ -51,6 +51,10 @@ page or line references into the downloads.
   a facing holds while a unit stands still.
 - `assemble.mjs` runs them all and fills `battle.in.yaml`'s placeholders into
   `../battle.yaml`.
+- `npm run tracks` then checks the tracks (enemies close, friendly blocks over
+  each other, speeds, events away from their person). What it finds that the
+  battle means (aircraft and ships faster than troops, a headquarters aboard
+  its ship) is listed with the reason in `check-allow.txt`.
 - `dem.mjs <lon> <lat>` prints the GLO-30 height at a point.
 
 ## What could not be fetched

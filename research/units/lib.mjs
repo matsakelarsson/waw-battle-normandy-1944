@@ -13,3 +13,5 @@ export function U(id, side, name, short, type, echelon, strength, commander, poi
 }
 export const P = (id, name, role, side, track, events = []) => ({ id, name, role, side, track: track.map(([t, w]) => (typeof w === 'string' ? { t, with: w } : { t, at: w })), events: events.map(([t, kind, text, at]) => ({ t, kind, text, at: at ?? undefined })) });
 export const M = (t, title, body, facts = [], view = null) => ({ t, title, body, facts, view });
+/** A point `east` and `north` metres from a named place: near(SME, 150, -80) keeps the place's name in the source. */
+export const near = ([lon, lat], east, north) => [+(lon + east / (111320 * Math.cos((lat * Math.PI) / 180))).toFixed(4), +(lat + north / 110540).toFixed(4)];
