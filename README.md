@@ -92,4 +92,4 @@ battle sites work. Commands: `npm install`, `npm test`, `npm run build`,
 checks the tracks; what it finds that the battle means is listed, with the
 reason, in `research/check-allow.txt`.
 
-GPL-3.0 (LICENSE).
+GPL-3.0 (LICENSE), with the attribution terms in NOTICE.md.
