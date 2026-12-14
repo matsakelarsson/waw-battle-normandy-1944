@@ -4605,6 +4605,21 @@ units:
         depth_m: 400
         state: engaged
         note: Fires 15 torpedoes at Force D and Force S from inside the Allied aircraft smoke screen; position an estimate (BS39 p. 88; Morison says 18).
+      - t: 1944-06-06T05:19
+        at:
+          - -0.1358
+          - 49.4487
+        frontage_m: 300
+        depth_m: 400
+        state: moving
+        note: Turning away to the north after firing; course an estimate (BS39 p. 88).
+      - t: 1944-06-06T05:24
+        at:
+          - -0.1245
+          - 49.4691
+        frontage_m: 300
+        depth_m: 400
+        state: moving
       - t: 1944-06-06T05:35
         at:
           - -0.08
@@ -4640,6 +4655,7 @@ units:
         at:
           - -0.27
           - 49.425
+        facing: 180
         frontage_m: 11
         depth_m: 110
         state: formed
@@ -4648,6 +4664,7 @@ units:
         at:
           - -0.27
           - 49.425
+        facing: 180
         frontage_m: 11
         depth_m: 110
         state: destroyed
@@ -4656,6 +4673,7 @@ units:
         at:
           - -0.27
           - 49.425
+        facing: 180
         frontage_m: 11
         depth_m: 110
         state: gone
@@ -6002,10 +6020,20 @@ units:
         at:
           - -1.188
           - 49.516
+        facing: 239
         frontage_m: 11
         depth_m: 110
         state: engaged
         note: Picks up Corry's survivors under fire (WP, USS Corry).
+      - t: 1944-06-06T07:20
+        at:
+          - -1.188
+          - 49.516
+        facing: 59
+        frontage_m: 11
+        depth_m: 110
+        state: engaged
+        note: The survivors are off the wreck by 07:30 (WP, USS Corry); the time she leaves is an estimate.
       - t: 1944-06-06T08:00
         at:
           - -1.165
@@ -6052,10 +6080,20 @@ units:
         at:
           - -1.186
           - 49.513
+        facing: 295
         frontage_m: 11
         depth_m: 110
         state: engaged
         note: Helps rescue Corry's crew (WP, USS Corry).
+      - t: 1944-06-06T07:25
+        at:
+          - -1.186
+          - 49.513
+        facing: 115
+        frontage_m: 11
+        depth_m: 110
+        state: engaged
+        note: The survivors are off the wreck by 07:30 (WP, USS Corry); the time she leaves is an estimate.
       - t: 1944-06-06T08:00
         at:
           - -1.16
@@ -6088,6 +6126,7 @@ units:
         at:
           - -1.12
           - 49.466
+        facing: 235
         frontage_m: 7
         depth_m: 53
         state: destroyed
@@ -6096,6 +6135,7 @@ units:
         at:
           - -1.12
           - 49.466
+        facing: 235
         frontage_m: 7
         depth_m: 53
         state: gone
@@ -6117,6 +6157,7 @@ units:
         at:
           - -1.1498
           - 49.453
+        facing: 239
         frontage_m: 10
         depth_m: 35
         state: destroyed
@@ -6125,6 +6166,7 @@ units:
         at:
           - -1.1498
           - 49.453
+        facing: 239
         frontage_m: 10
         depth_m: 35
         state: gone
@@ -12109,10 +12151,20 @@ units:
         at:
           - -0.855
           - 49.376
+        facing: 118
         frontage_m: 11
         depth_m: 110
         state: engaged
         note: "Off Easy Red: a villa, then a rocket battery silenced after noon (Morison p. 147)."
+      - t: 1944-06-06T12:20
+        at:
+          - -0.855
+          - 49.376
+        facing: 288
+        frontage_m: 11
+        depth_m: 110
+        state: engaged
+        note: The rocket battery silenced, she moves west (Morison p. 147); the time an estimate.
       - t: 1944-06-06T13:00
         at:
           - -0.879
@@ -12216,6 +12268,7 @@ units:
         at:
           - -0.845
           - 49.372
+        facing: 112
         frontage_m: 11
         depth_m: 110
         state: engaged
@@ -12224,6 +12277,7 @@ units:
         at:
           - -0.862
           - 49.376
+        facing: 290
         frontage_m: 11
         depth_m: 110
         state: engaged
@@ -12232,6 +12286,7 @@ units:
         at:
           - -0.862
           - 49.376
+        facing: 290
         frontage_m: 11
         depth_m: 110
         state: formed
@@ -12653,6 +12708,7 @@ units:
         at:
           - -0.66
           - 49.43
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12661,6 +12717,7 @@ units:
         at:
           - -0.66
           - 49.43
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: engaged
@@ -12669,6 +12726,7 @@ units:
         at:
           - -0.66
           - 49.43
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12677,6 +12735,7 @@ units:
         at:
           - -0.66
           - 49.43
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12743,6 +12802,7 @@ units:
         at:
           - -0.55
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12751,6 +12811,7 @@ units:
         at:
           - -0.55
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: engaged
@@ -12759,6 +12820,7 @@ units:
         at:
           - -0.55
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12766,6 +12828,7 @@ units:
         at:
           - -0.55
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: engaged
@@ -12774,6 +12837,7 @@ units:
         at:
           - -0.55
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12781,6 +12845,7 @@ units:
         at:
           - -0.55
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12875,6 +12940,7 @@ units:
         at:
           - -0.5
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12883,6 +12949,7 @@ units:
         at:
           - -0.5
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: engaged
@@ -12891,6 +12958,7 @@ units:
         at:
           - -0.5
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed
@@ -12898,6 +12966,7 @@ units:
         at:
           - -0.5
           - 49.42
+        facing: 180
         frontage_m: 20
         depth_m: 170
         state: formed

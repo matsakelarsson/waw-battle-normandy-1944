@@ -111,7 +111,9 @@ export const units = [
     [T('6 03:40'), [-1.1200, 49.6050], 'moving', null, DD],
     [T('6 05:00'), [-1.1650, 49.5250], 'formed', 'Fire support station near Corry, place an estimate.'],
     [T('6 05:50'), [-1.1650, 49.5250], 'engaged', null],
-    [T('6 06:50'), [-1.1880, 49.5160], 'engaged', 'Picks up Corry\'s survivors under fire (WP, USS Corry).'],
+    // She lies to among the survivors, comes about there, and goes back to her station.
+    [T('6 06:50'), [-1.1880, 49.5160], 'engaged', 'Picks up Corry\'s survivors under fire (WP, USS Corry).', { facing: 239 }],
+    [T('6 07:20'), [-1.1880, 49.5160], 'engaged', 'The survivors are off the wreck by 07:30 (WP, USS Corry); the time she leaves is an estimate.', { facing: 59 }],
     [T('6 08:00'), [-1.1650, 49.5250], 'engaged', null],
     [T('7 01:00'), [-1.1650, 49.5250], 'engaged', null],
   ]),
@@ -119,19 +121,21 @@ export const units = [
     [T('6 03:40'), [-1.1100, 49.6000], 'moving', null, DD],
     [T('6 05:00'), [-1.1600, 49.5050], 'formed', 'Fire support station, place an estimate.'],
     [T('6 05:50'), [-1.1600, 49.5050], 'engaged', null],
-    [T('6 06:55'), [-1.1860, 49.5130], 'engaged', 'Helps rescue Corry\'s crew (WP, USS Corry).'],
+    // She lies to among the survivors, comes about there, and goes back to her station.
+    [T('6 06:55'), [-1.1860, 49.5130], 'engaged', 'Helps rescue Corry\'s crew (WP, USS Corry).', { facing: 295 }],
+    [T('6 07:25'), [-1.1860, 49.5130], 'engaged', 'The survivors are off the wreck by 07:30 (WP, USS Corry); the time she leaves is an estimate.', { facing: 115 }],
     [T('6 08:00'), [-1.1600, 49.5050], 'engaged', null],
     [T('7 01:00'), [-1.1600, 49.5050], 'engaged', null],
   ]),
   U('utah-pc-1261', 'us', 'PC-1261 (Red Beach primary control vessel)', 'PC-1261', 'ship', null, null, null, [
     [T('6 04:55'), [-0.9750, 49.5320], 'moving', 'Leaves the Transport Area for the beach at about 04:55 (Utah Beach to Cherbourg p. 43).', { frontage_m: 7, depth_m: 53 }],
-    [T('6 05:55'), [-1.1200, 49.4660], 'destroyed', 'Sunk, probably by a mine, more than 7,000 yd out and already late; the first wave is left with one guide (Utah Beach to Cherbourg pp. 43, 45). Hull number from later accounts; position an estimate.'],
-    [T('6 06:10'), [-1.1200, 49.4660], 'gone', null],
+    [T('6 05:55'), [-1.1200, 49.4660], 'destroyed', 'Sunk, probably by a mine, more than 7,000 yd out and already late; the first wave is left with one guide (Utah Beach to Cherbourg pp. 43, 45). Hull number from later accounts; position an estimate.', { facing: 235 }],
+    [T('6 06:10'), [-1.1200, 49.4660], 'gone', null, { facing: 235 }],   // sinks on her course, not swinging
   ]),
   U('utah-lct-dd-a70', 'us', 'LCT with four DD tanks of Co. A, 70th Tank Battalion', 'LCT', 'landing-craft', null, null, null, [
     [T('6 05:10'), [-1.0300, 49.5000], 'moving', 'One of eight LCTs bringing the 32 DD tanks (Utah Beach to Cherbourg p. 44).', { frontage_m: 10, depth_m: 35 }],
-    [T('6 06:00'), [-1.1498, 49.4530], 'destroyed', 'Hits a mine about 3 miles south of the Îles St-Marcouf; four tanks and crews lost (Utah Beach to Cherbourg p. 43; WP, Utah Beach, citing Balkoski p. 204). Position an estimate.'],
-    [T('6 06:15'), [-1.1498, 49.4530], 'gone', null],
+    [T('6 06:00'), [-1.1498, 49.4530], 'destroyed', 'Hits a mine about 3 miles south of the Îles St-Marcouf; four tanks and crews lost (Utah Beach to Cherbourg p. 43; WP, Utah Beach, citing Balkoski p. 204). Position an estimate.', { facing: 239 }],
+    [T('6 06:15'), [-1.1498, 49.4530], 'gone', null, { facing: 239 }],   // sinks on her course, not swinging
   ]),
 
   // ---------------- The seaborne assault ----------------

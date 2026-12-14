@@ -62,14 +62,19 @@ export const units = [
       'Sails from Le Havre, ordered first to Port-en-Bessin, then to the Orne estuary (BS39 p. 86; Harrison p. 301). Commander Korvettenkapitän Heinrich Hoffmann (name not in the sources read).', { frontage_m: 300, depth_m: 400 }],
     [T('6 05:15'), [-0.1200, 49.4400], 'engaged',
       'Fires 15 torpedoes at Force D and Force S from inside the Allied aircraft smoke screen; position an estimate (BS39 p. 88; Morison says 18).'],
+    // The turn away is drawn through the north, in two bends wide enough for the three boats under way; the
+    // sources give no course or turning point, so both points are estimates that keep the written 05:15 and 05:35.
+    [T('6 05:19'), [-0.1358, 49.4487], 'moving', 'Turning away to the north after firing; course an estimate (BS39 p. 88).'],
+    [T('6 05:24'), [-0.1245, 49.4691], 'moving', null],
     [T('6 05:35'), [-0.0800, 49.4500], 'moving', 'Turns away into the smoke under fire from Warspite (radar, 14,000 yd), Ramillies, Mauritius, Arethusa; Warspite claims one sunk, the Germans report only minor damage (BS39 p. 88).'],
     [T('6 06:45'), [0.0700, 49.4850], 'gone', 'Back in Le Havre to re-arm (Harrison p. 301; Morison p. 183).'],
   ]),
   U('day-svenner', 'gb', 'HNoMS Svenner (Norwegian destroyer, Force S bombarding destroyers)', 'Svenner', 'ship', null, 219, null, [
     [T('6 04:30'), [-0.2700, 49.6100], 'moving', 'Comes down the swept channels with Force S (BS39 pp. 87-88).', { frontage_m: 11, depth_m: 110 }],
-    [T('6 05:10'), [-0.2700, 49.4250], 'formed', 'Waiting stopped with the starboard division of bombarding destroyers near Largs at the lowering position (Talbot, BS39 p. 87); position an estimate.'],
-    [T('6 05:30'), [-0.2700, 49.4250], 'destroyed', 'Torpedoed under the boiler room; breaks her back and sinks: 1 British and 32 Norwegians killed, 185 rescued (BS39 p. 88; wp-en Svenner).'],
-    [T('6 05:40'), [-0.2700, 49.4250], 'gone', null],
+    // Stopped, she keeps the head she came down the channel with (south); the sources give none.
+    [T('6 05:10'), [-0.2700, 49.4250], 'formed', 'Waiting stopped with the starboard division of bombarding destroyers near Largs at the lowering position (Talbot, BS39 p. 87); position an estimate.', { facing: 180 }],
+    [T('6 05:30'), [-0.2700, 49.4250], 'destroyed', 'Torpedoed under the boiler room; breaks her back and sinks: 1 British and 32 Norwegians killed, 185 rescued (BS39 p. 88; wp-en Svenner).', { facing: 180 }],
+    [T('6 05:40'), [-0.2700, 49.4250], 'gone', null, { facing: 180 }],
   ]),
   U('day-x23', 'gb', 'Midget submarine X23 (marking Sword)', 'X23', 'ship', null, 5, null, [
     [START, [-0.3000, 49.3300], 'formed', 'Lying on the bottom off Sword since 4 June; position an estimate (Ellis p. 161).', { frontage_m: 3, depth_m: 16 }],

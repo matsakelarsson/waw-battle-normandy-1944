@@ -41,17 +41,3 @@ overlap gj-nnsh × gj-fgh  # Fort Garry Horse with the North Nova Scotias
 overlap gj-nnsh × gj-sherb  # Sherbrooke Fusiliers with the North Nova Scotias (the 9th Brigade's advance)
 overlap gj-fgh × gj-sherb  # two armoured regiments passing on the road south in the evening
 overlap gj-nshore × gj-48-cdo  # 48 Commando lands in the North Shore's sector at Saint-Aubin, just east of the strongpoint, and sets off for Langrune from there (Stacey p. 114; Ellis p. 183)
-
-# Ships turning about where they lie, or reversing between two legs under way, found when the ship check
-# came in (13 Dec 2026). They are drawn no worse than before; each wants the points she turns at.
-reverse day-5-tb-flotilla 05:15 +1
-turn day-svenner 05:10 +1
-reverse utah-fitch 06:50 +1
-reverse utah-hobson 06:55 +1
-turn utah-pc-1261 05:55 +1
-turn utah-lct-dd-a70 06:00 +1
-reverse omaha-thompson 11:40 +1
-turn omaha-carmick 13:38 +1
-turn gj-ajax 05:20 +1
-turn gj-orion 05:20 +1
-turn gj-belfast 05:20 +1

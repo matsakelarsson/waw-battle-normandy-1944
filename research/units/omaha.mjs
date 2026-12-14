@@ -391,7 +391,9 @@ export const units = [
   U('omaha-thompson', 'us', 'USS Thompson (destroyer)', 'Thompson', 'ship', null, null, null, [
     [T('6 05:40'), [-0.9330, 49.4140], 'engaged', '2,200 yards off Pointe de la Percée; 163 rounds before and after H-hour (Morison p. 121).', DD],
     [T('6 11:00'), [-0.9370, 49.4050], 'engaged', 'Takes apart the radar station west of Pointe de la Percée (Morison p. 147).'],
-    [T('6 11:40'), [-0.8550, 49.3760], 'engaged', 'Off Easy Red: a villa, then a rocket battery silenced after noon (Morison p. 147).'],
+    // She lies to off Easy Red while she fires, comes about there, and steams back west to les Moulins.
+    [T('6 11:40'), [-0.8550, 49.3760], 'engaged', 'Off Easy Red: a villa, then a rocket battery silenced after noon (Morison p. 147).', { facing: 118 }],
+    [T('6 12:20'), [-0.8550, 49.3760], 'engaged', 'The rocket battery silenced, she moves west (Morison p. 147); the time an estimate.', { facing: 288 }],
     [T('6 13:00'), [-0.8790, 49.3810], 'engaged', 'Off les Moulins; fire again at 14:03 (Morison p. 147).'],
     [T('6 17:20'), [-0.9300, 49.4040], 'engaged', '12 rounds seal an observation slot on Pointe de la Percée; 638 rounds in the day (Morison p. 147).'],
     [T('6 18:30'), [-0.9884, 49.4150], 'formed', 'Relieves Satterlee off Pointe du Hoc (Morison p. 147).'],
@@ -407,9 +409,10 @@ export const units = [
   U('omaha-carmick', 'us', 'USS Carmick (destroyer)', 'Carmick', 'ship', null, null, null, [
     [T('6 05:40'), [-0.8900, 49.4200], 'engaged', '250 rounds on the bluff between Vierville and les Moulins (Morison p. 122); place an estimate.', DD],
     [T('6 08:30'), [-0.8970, 49.3860], 'engaged', 'Ranging the beach up to 900 yards off; fires where the tanks on the promenade road fire (OB p. 81; Morison p. 145).'],
-    [T('6 13:30'), [-0.8450, 49.3720], 'engaged', 'Called to the Colleville exit to help Frankford; troops then advance up it; 1,127 rounds in the day (Morison p. 145).'],
-    [T('6 17:20'), [-0.8620, 49.3760], 'engaged', 'Hunts the battery shelling E-1, without success (OB p. 102).'],
-    [T('6 19:00'), [-0.8620, 49.3760], 'formed', null],
+    // From 13:30 she barely moves (1.3 km in four hours): her head comes round slowly from her course in to the way she edges.
+    [T('6 13:30'), [-0.8450, 49.3720], 'engaged', 'Called to the Colleville exit to help Frankford; troops then advance up it; 1,127 rounds in the day (Morison p. 145).', { facing: 112 }],
+    [T('6 17:20'), [-0.8620, 49.3760], 'engaged', 'Hunts the battery shelling E-1, without success (OB p. 102).', { facing: 290 }],
+    [T('6 19:00'), [-0.8620, 49.3760], 'formed', null, { facing: 290 }],
   ]),
   U('omaha-frankford', 'us', 'USS Frankford (destroyer; Capt. Sanders, Comdesron 18)', 'Frankford', 'ship', null, null, null, [
     [T('6 05:00'), [-0.8700, 49.5450], 'formed', 'Screening the transport area (Morison p. 145).', DD],

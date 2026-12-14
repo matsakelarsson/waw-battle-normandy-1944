@@ -57,11 +57,12 @@ export const units = [
 
   // Bombarding Force K (Gold): Captain Longley-Cook in Argonaut (Ellis App. II pp. 502, 505).
   U('gj-ajax', 'gb', 'HMS Ajax (cruiser, Bombarding Force K)', 'Ajax', 'ship', null, null, null, [
+    // On her station she lies with her head the way she came in (south); the sources give none.
     [T('6 04:30'), [-0.6600, 49.6200], 'moving', 'Bombarding Force K (Ellis App. II p. 505).', CRUISER],
-    [T('6 05:20'), [-0.6600, 49.4300], 'formed', 'On her station off Longues (an estimate).'],
-    [T('6 05:30'), [-0.6600, 49.4300], 'engaged', 'Opens on the Longues battery at 05:30 (Ellis p. 163; WP: 05:37). Two of its four guns are knocked out through the embrasures (Stacey p. 95).'],
-    [T('6 08:45'), [-0.6600, 49.4300], 'formed', 'Longues silenced at about 08:45, after 179 shells from Ajax and Argonaut (Ellis p. 163).'],
-    [T('7 01:00'), [-0.6600, 49.4300], 'formed', null],
+    [T('6 05:20'), [-0.6600, 49.4300], 'formed', 'On her station off Longues (an estimate).', { facing: 180 }],
+    [T('6 05:30'), [-0.6600, 49.4300], 'engaged', 'Opens on the Longues battery at 05:30 (Ellis p. 163; WP: 05:37). Two of its four guns are knocked out through the embrasures (Stacey p. 95).', { facing: 180 }],
+    [T('6 08:45'), [-0.6600, 49.4300], 'formed', 'Longues silenced at about 08:45, after 179 shells from Ajax and Argonaut (Ellis p. 163).', { facing: 180 }],
+    [T('7 01:00'), [-0.6600, 49.4300], 'formed', null, { facing: 180 }],
   ]),
   U('gj-argonaut', 'gb', 'HMS Argonaut (cruiser, flagship of Bombarding Force K)', 'Argonaut', 'ship', null, null, null, [
     [T('6 04:30'), [-0.6300, 49.6200], 'moving', 'Flagship of Bombarding Force K, Captain E. W. L. Longley-Cook (Ellis App. II p. 502).', CRUISER],
@@ -71,13 +72,14 @@ export const units = [
     [T('7 01:00'), [-0.6300, 49.4300], 'formed', null],
   ]),
   U('gj-orion', 'gb', 'HMS Orion (cruiser, Bombarding Force K)', 'Orion', 'ship', null, null, null, [
+    // On her station she lies with her head the way she came in (south); the sources give none.
     [T('6 04:30'), [-0.5500, 49.6200], 'moving', 'Bombarding Force K (Ellis App. II p. 505).', CRUISER],
-    [T('6 05:20'), [-0.5500, 49.4200], 'formed', 'On station off King (an estimate).'],
-    [T('6 05:40'), [-0.5500, 49.4200], 'engaged', 'Registers twelve hits on the Mont Fleury battery, which never fires (Ellis p. 176; time an estimate).'],
-    [T('6 07:25'), [-0.5500, 49.4200], 'formed', null],
-    [T('6 19:30'), [-0.5500, 49.4200], 'engaged', 'Fires on German armour reported between Rucqueville and Brécy: three vehicles hit, the rest scattered; some shells fall among British troops (Ellis p. 211).'],
-    [T('6 20:40'), [-0.5500, 49.4200], 'formed', null],
-    [T('7 01:00'), [-0.5500, 49.4200], 'formed', null],
+    [T('6 05:20'), [-0.5500, 49.4200], 'formed', 'On station off King (an estimate).', { facing: 180 }],
+    [T('6 05:40'), [-0.5500, 49.4200], 'engaged', 'Registers twelve hits on the Mont Fleury battery, which never fires (Ellis p. 176; time an estimate).', { facing: 180 }],
+    [T('6 07:25'), [-0.5500, 49.4200], 'formed', null, { facing: 180 }],
+    [T('6 19:30'), [-0.5500, 49.4200], 'engaged', 'Fires on German armour reported between Rucqueville and Brécy: three vehicles hit, the rest scattered; some shells fall among British troops (Ellis p. 211).', { facing: 180 }],
+    [T('6 20:40'), [-0.5500, 49.4200], 'formed', null, { facing: 180 }],
+    [T('7 01:00'), [-0.5500, 49.4200], 'formed', null, { facing: 180 }],
   ]),
   U('gj-emerald', 'gb', 'HMS Emerald (cruiser, Bombarding Force K)', 'Emerald', 'ship', null, null, null, [
     [T('6 04:30'), [-0.6000, 49.6200], 'moving', 'Bombarding Force K (Ellis App. II p. 505).', CRUISER],
@@ -93,11 +95,12 @@ export const units = [
   ]),
   // Bombarding Force E (Juno): Rear-Admiral Dalrymple-Hamilton in Belfast.
   U('gj-belfast', 'gb', 'HMS Belfast (cruiser, flagship of Bombarding Force E)', 'Belfast', 'ship', null, null, null, [
+    // On her station she lies with her head the way she came in (south); the sources give none.
     [T('6 04:30'), [-0.5000, 49.6200], 'moving', 'Flagship of Bombarding Force E, Rear-Admiral F. H. G. Dalrymple-Hamilton (Ellis App. II p. 502).', CRUISER],
-    [T('6 05:20'), [-0.5000, 49.4200], 'formed', 'On station (an estimate).'],
-    [T('6 05:30'), [-0.5000, 49.4200], 'engaged', 'Opens on the Ver-sur-Mer battery at 05:30 (Stacey p. 94); her two-hour bombardment leaves its garrison "with little further will to fight" (Ellis p. 176).'],
-    [T('6 07:35'), [-0.5000, 49.4200], 'formed', null],
-    [T('7 01:00'), [-0.5000, 49.4200], 'formed', null],
+    [T('6 05:20'), [-0.5000, 49.4200], 'formed', 'On station (an estimate).', { facing: 180 }],
+    [T('6 05:30'), [-0.5000, 49.4200], 'engaged', 'Opens on the Ver-sur-Mer battery at 05:30 (Stacey p. 94); her two-hour bombardment leaves its garrison "with little further will to fight" (Ellis p. 176).', { facing: 180 }],
+    [T('6 07:35'), [-0.5000, 49.4200], 'formed', null, { facing: 180 }],
+    [T('7 01:00'), [-0.5000, 49.4200], 'formed', null, { facing: 180 }],
   ]),
   U('gj-diadem', 'gb', 'HMS Diadem (cruiser, Bombarding Force E)', 'Diadem', 'ship', null, null, null, [
     [T('6 04:30'), [-0.4400, 49.6200], 'moving', 'Bombarding Force E (Ellis App. II p. 505).', CRUISER],
